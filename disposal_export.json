@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T06:24:16",
+  "generated_at": "2026-12-23T15:54:15",
   "as_of": "2026-12-23",
   "source": "TWSE/TPEx 官方公開 API，非即時（依 GitHub Actions 排程執行時間為準）",
   "today_new_disposal": [
@@ -37,7 +37,608 @@
       "reason": "連續3個營業日"
     }
   ],
-  "today_new_attention": [],
+  "today_new_attention": [
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "030493",
+      "name": "希華凱基64購03",
+      "announce_date": "2026-12-23",
+      "count": "3",
+      "reason": "最近六個營業日累積收盤價漲幅達35.55%﹝第一款﹞。",
+      "close": "5.85"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "040615",
+      "name": "一詮統一6A購01",
+      "announce_date": "2026-12-23",
+      "count": "1",
+      "reason": "最近六個營業日累積收盤價跌幅達37.71%﹝第一款﹞。",
+      "close": "1.16"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "043892",
+      "name": "旺宏統一6B購01",
+      "announce_date": "2026-12-23",
+      "count": "1",
+      "reason": "最近六個營業日累積收盤價跌幅達36.89%﹝第一款﹞。",
+      "close": "1.10"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "052219",
+      "name": "愛普統一64購02",
+      "announce_date": "2026-12-23",
+      "count": "2",
+      "reason": "最近六個營業日累積收盤價跌幅達40.67%﹝第一款﹞。",
+      "close": "1.07"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "053659",
+      "name": "臻鼎統一61購03",
+      "announce_date": "2026-12-23",
+      "count": "1",
+      "reason": "最近六個營業日累積收盤價跌幅達47.31%﹝第一款﹞。",
+      "close": "1.13"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "054455",
+      "name": "聯電統一61購06",
+      "announce_date": "2026-12-23",
+      "count": "1",
+      "reason": "最近六個營業日累積收盤價跌幅達42.08%﹝第一款﹞。",
+      "close": "0.32"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "054474",
+      "name": "華新科統一61購04",
+      "announce_date": "2026-12-23",
+      "count": "1",
+      "reason": "最近六個營業日累積收盤價跌幅達38.94%﹝第一款﹞。",
+      "close": "0.66"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "056857",
+      "name": "欣興統一66購01",
+      "announce_date": "2026-12-23",
+      "count": "1",
+      "reason": "最近六個營業日累積收盤價跌幅達48.00%﹝第一款﹞。",
+      "close": "1.86"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "059421",
+      "name": "景碩統一68購01",
+      "announce_date": "2026-12-23",
+      "count": "1",
+      "reason": "最近六個營業日累積收盤價跌幅達47.50%﹝第一款﹞。",
+      "close": "1.11"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "063469",
+      "name": "聯茂統一64購06",
+      "announce_date": "2026-12-23",
+      "count": "2",
+      "reason": "最近六個營業日累積收盤價跌幅達44.03%﹝第一款﹞。",
+      "close": "1.76"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "071530",
+      "name": "南亞統一64購02",
+      "announce_date": "2026-12-23",
+      "count": "1",
+      "reason": "最近六個營業日累積收盤價跌幅達38.65%﹝第一款﹞。",
+      "close": "2.63"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "072448",
+      "name": "聯茂富邦63購01",
+      "announce_date": "2026-12-23",
+      "count": "1",
+      "reason": "最近六個營業日累積收盤價跌幅達39.09%﹝第一款﹞。",
+      "close": "0.84"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "074567",
+      "name": "揚明光國票65購01",
+      "announce_date": "2026-12-23",
+      "count": "1",
+      "reason": "最近六個營業日累積收盤價漲幅達43.41%﹝第一款﹞。",
+      "close": "0.64"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "076137",
+      "name": "宏致統一67購01",
+      "announce_date": "2026-12-23",
+      "count": "1",
+      "reason": "最近六個營業日累積收盤價跌幅達38.42%﹝第一款﹞。",
+      "close": "0.81"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "080708",
+      "name": "誠美材台新62購01",
+      "announce_date": "2026-12-23",
+      "count": "4",
+      "reason": "最近六個營業日累積收盤價漲幅達36.61%﹝第一款﹞。",
+      "close": "3.67"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "084627",
+      "name": "T50正2富邦73購01",
+      "announce_date": "2026-12-23",
+      "count": "1",
+      "reason": "最近六個營業日累積收盤價漲幅達45.47%﹝第一款﹞。",
+      "close": "4.05"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "2254",
+      "name": "巨鎧精密-創",
+      "announce_date": "2026-12-23",
+      "count": "11",
+      "reason": "12月23日之本益比為負值，且股價淨值比為9.83。另當日週轉率為 5.28%，暨群益證券商成交買進金額達新臺幣壹億元以上，且占當日該有價證券總成交金額比率為26.31%。且其股價淨值比較該類股股價淨值比四倍以上﹝第六款﹞。",
+      "close": "137.00"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "2383",
+      "name": "台光電",
+      "announce_date": "2026-12-23",
+      "count": "6",
+      "reason": "六個營業日起迄兩個營業日收盤價價差達685.00元且當日收盤價為最近六個營業日收盤價最低者<font color='#FF0000'>﹝第十一款﹞</font>。",
+      "close": "3090.00"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "2468",
+      "name": "華經",
+      "announce_date": "2026-12-23",
+      "count": "21",
+      "reason": "最近六個營業日之累積週轉率為403.55% 。且12月23日之週轉率為55.96%<font color='#FF0000'>﹝第十款﹞</font>。",
+      "close": "70.00"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "2485",
+      "name": "兆赫",
+      "announce_date": "2026-12-23",
+      "count": "5",
+      "reason": "12月22日之最近六個營業日之當日沖銷成交量占最近六個營業日總成交量比率65.32%，且12月22日當日沖銷成交量占該日總成交量比率74.65%<font color='#FF0000'>﹝第十三款﹞</font>。",
+      "close": "38.00"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "3450",
+      "name": "聯鈞",
+      "announce_date": "2026-12-23",
+      "count": "8",
+      "reason": "12月22日之最近六個營業日之當日沖銷成交量占最近六個營業日總成交量比率64.78%，且12月22日當日沖銷成交量占該日總成交量比率68.55%<font color='#FF0000'>﹝第十三款﹞</font>。",
+      "close": "248.50"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "3596",
+      "name": "智易",
+      "announce_date": "2026-12-23",
+      "count": "1",
+      "reason": "最近六個營業日累積收盤價漲幅達40.06%。且12月23日之成交量為最近六十個營業日日平均成交量之12.95 倍﹝第三款﹞。且12月23日之週轉率為11.44%﹝第四款﹞。",
+      "close": "208.00"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "3715",
+      "name": "定穎投控",
+      "announce_date": "2026-12-23",
+      "count": "8",
+      "reason": "12月22日之最近六個營業日之當日沖銷成交量占最近六個營業日總成交量比率71.09%，且12月22日當日沖銷成交量占該日總成交量比率66.69%<font color='#FF0000'>﹝第十三款﹞</font>。",
+      "close": "151.50"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "4540",
+      "name": "全球傳動",
+      "announce_date": "2026-12-23",
+      "count": "2",
+      "reason": "最近六個營業日累積收盤價漲幅達27.71%。且12月23日之週轉率為12.66%﹝第四款﹞。12月22日之最近六個營業日之當日沖銷成交量占最近六個營業日總成交量比率62.33%，且12月22日當日沖銷成交量占該日總成交量比率71.53%<font color='#FF0000'>﹝第十三款﹞</font>。",
+      "close": "66.00"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "4919",
+      "name": "新唐",
+      "announce_date": "2026-12-23",
+      "count": "4",
+      "reason": "最近六個營業日累積收盤價漲幅達25.30%。且12月23日之週轉率為10.79%﹝第四款﹞。12月22日之最近六個營業日之當日沖銷成交量占最近六個營業日總成交量比率61.67%，且12月22日當日沖銷成交量占該日總成交量比率65.68%<font color='#FF0000'>﹝第十三款﹞</font>。",
+      "close": "117.50"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "4968",
+      "name": "立積",
+      "announce_date": "2026-12-23",
+      "count": "1",
+      "reason": "最近六個營業日累積收盤價漲幅達26.83%。且12月23日之成交量為最近六十個營業日日平均成交量之12.38 倍﹝第三款﹞。",
+      "close": "88.40"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "5388",
+      "name": "中磊",
+      "announce_date": "2026-12-23",
+      "count": "1",
+      "reason": "最近六個營業日累積收盤價漲幅達36.23%。且12月23日之成交量為最近六十個營業日日平均成交量之20.71 倍﹝第三款﹞。且12月23日之週轉率為33.16%﹝第四款﹞。",
+      "close": "102.00"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "6550",
+      "name": "北極星藥業-KY",
+      "announce_date": "2026-12-23",
+      "count": "3",
+      "reason": "最近六個營業日累積收盤價漲幅達27.54%。且12月23日之成交量為最近六十個營業日日平均成交量之6.08倍﹝第三款﹞。且12月23日兆豐證券商賣出之比率為36.61%﹝第五款﹞。",
+      "close": "20.90"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "7765",
+      "name": "中華資安",
+      "announce_date": "2026-12-23",
+      "count": "13",
+      "reason": "最近六個營業日累積收盤價漲幅達39.19%。且12月23日之週轉率為38.00%﹝第四款﹞。最近三十個營業日起迄兩個營業日之收盤價漲幅達175.51% 。最近六十個營業日起迄兩個營業日之收盤價漲幅達180.08% 。最近九十個營業日起迄兩個營業日之收盤價漲幅達198.01% ﹝第二款﹞。12月22日之最近六個營業日之當日沖銷成交量占最近六個營業日總成交量比率78.16%，且12月22日當日沖銷成交量占該日總成交量比率77.70%<font color='#FF0000'>﹝第十三款﹞</font>。",
+      "close": "675.00"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "8033",
+      "name": "雷虎",
+      "announce_date": "2026-12-23",
+      "count": "4",
+      "reason": "12月23日之本益比為 426.56，且股價淨值比為6.95。另當日週轉率為11.23%，暨元大證券商成交賣出金額達新臺幣壹億元以上，且占當日該有價證券總成交金額比率為30.19%。且其股價淨值比較該類股股價淨值比四倍以上﹝第六款﹞。",
+      "close": "136.50"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "9103",
+      "name": "美德醫療-DR",
+      "announce_date": "2026-12-23",
+      "count": "23",
+      "reason": "公開資訊觀測站公告當日之前一個營業日臺灣存託憑證兩地收盤價溢價107.36% ﹝第八款﹞。",
+      "close": "4.81"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "3105",
+      "name": "穩懋",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(自當日之前一個營業日起)之當日沖銷成交量占總成交量比率達73.31%，當日之前一個營業日當日沖銷成交量占總成交量達76.97%（第十三款)",
+      "close": "518.00"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "3163",
+      "name": "波若威",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(自當日之前一個營業日起)之當日沖銷成交量占總成交量比率達67.83%，當日之前一個營業日當日沖銷成交量占總成交量達75.33%（第十三款)",
+      "close": "337.50"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "3259",
+      "name": "鑫創",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)累積之最後成交價漲幅達52.35%(第一款)",
+      "close": "11.05"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "3491",
+      "name": "昇達科",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "當日本益比為102.14、股價淨值比為22.37且為其所屬產業類別股價淨值比之5.1倍、當日週轉率達6.09%(第六款)",
+      "close": "1525.00"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "3558",
+      "name": "神準",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)累積之最後成交價漲幅達35.14%(第一款)當日之成交量較最近六十個營業日日平均成交量放大14.52倍(第三款)",
+      "close": "131.50"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "4147",
+      "name": "中裕",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)累積之最後成交價漲幅達27.11%，當日之成交量較最近六十個營業日日平均成交量放大6.92倍(第三款)",
+      "close": "72.40"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "4174",
+      "name": "浩鼎",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近三十個營業日(含當日)起迄兩個營業日之最後成交價漲幅達164.54%(第二款)最近六十個營業日(含當日)起迄兩個營業日之最後成交價漲幅達390.72%(第二款)最近九十個營業日(含當日)起迄兩個營業日之最後成交價漲幅達448.02%(第二款)",
+      "close": "145.50"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "4198",
+      "name": "欣大健康",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)累積之最後成交價漲幅達46.6%(第一款)最近三十個營業日(含當日)起迄兩個營業日之最後成交價漲幅達129.94%(第二款)",
+      "close": "107.50"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "4979",
+      "name": "華星光",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(自當日之前一個營業日起)之當日沖銷成交量占總成交量比率達62.97%，當日之前一個營業日當日沖銷成交量占總成交量達75.01%（第十三款)",
+      "close": "278.50"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "5212",
+      "name": "凌網",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)累積之最後成交價漲幅達34.17%，當日之成交量較最近六十個營業日日平均成交量放大10.32倍(第三款)",
+      "close": "77.40"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "5490",
+      "name": "同亨",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)累積之最後成交價漲幅達28.65%，當日週轉率達19.47%(第四款)",
+      "close": "52.70"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "6148",
+      "name": "驊宏資",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)之累積週轉率為171.19%，當日週轉率達40.86%(第十款)",
+      "close": "46.80"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "6163",
+      "name": "華電網",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(自當日之前一個營業日起)之當日沖銷成交量占總成交量比率達64.4%，當日之前一個營業日當日沖銷成交量占總成交量達66.27%（第十三款)",
+      "close": "41.15"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "6199",
+      "name": "天品",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)之累積週轉率為87.59%，當日週轉率達16.02%(第十款)",
+      "close": "187.50"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "6223",
+      "name": "旺矽",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)起迄兩個營業日之最後成交價價差達新臺幣840元(第十一款)",
+      "close": "2970.00"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "6231",
+      "name": "系微",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)累積之最後成交價漲幅達37.72%，當日之成交量較最近六十個營業日日平均成交量放大5.14倍(第三款)",
+      "close": "285.00"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "6245",
+      "name": "立端",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)之累積週轉率為60.26%，當日週轉率達21.95%(第十款)",
+      "close": "155.00"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "6263",
+      "name": "普萊德",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)累積之最後成交價漲幅達33.34%，當日之成交量較最近六十個營業日日平均成交量放大16.04倍(第三款)當日週轉率達17.03%(第四款)",
+      "close": "231.50"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "6510",
+      "name": "精測",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)起迄兩個營業日之最後成交價價差達新臺幣395元(第十一款)",
+      "close": "1715.00"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "6588",
+      "name": "東典光電",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)累積之最後成交價漲幅達27.32%，當日之成交量較最近六十個營業日日平均成交量放大8.37倍(第三款)當日週轉率達19.75%(第四款)",
+      "close": "90.40"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "6690",
+      "name": "安碁資訊",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)之累積週轉率為169.9%，當日週轉率達41.46%(第十款)",
+      "close": "396.00"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "6865",
+      "name": "偉康科技",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)累積之最後成交價漲幅達39.66%(第一款)最近六十個營業日(含當日)起迄兩個營業日之最後成交價漲幅達135.65%(第二款)最近九十個營業日(含當日)起迄兩個營業日之最後成交價漲幅達161.26%(第二款)",
+      "close": "66.10"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "6910",
+      "name": "德鴻",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)之日平均成交量較最近六十個營業日日平均成交量放大為5.77倍，當日成交量較最近六十個營業日之日平均成交量放大為11.36倍(第九款)",
+      "close": "31.20"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "704015",
+      "name": "台燿統一71購01",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)累積之最後成交價跌幅達48.08%(第一款)",
+      "close": "0.96"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "704106",
+      "name": "精材統一64購01",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)累積之最後成交價跌幅達44.9%(第一款)",
+      "close": "1.06"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "705481",
+      "name": "亞泰統一62購01",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)累積之最後成交價跌幅達46.82%(第一款)",
+      "close": "3.78"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "7547",
+      "name": "碩網",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)累積之最後成交價漲幅達33.92%，當日之成交量較最近六十個營業日日平均成交量放大12.6倍(第三款)",
+      "close": "74.60"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "7819",
+      "name": "精誠金融",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)累積之最後成交價漲幅達48.04%(第一款)",
+      "close": "58.90"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "8272",
+      "name": "全景軟體",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)累積之最後成交價漲幅達54.46%(第一款)最近三十個營業日(含當日)起迄兩個營業日之最後成交價漲幅達121.6%(第二款)最近六十個營業日(含當日)起迄兩個營業日之最後成交價漲幅達247.24%(第二款)最近九十個營業日(含當日)起迄兩個營業日之最後成交價漲幅達240.27%(第二款)",
+      "close": "220.50"
+    }
+  ],
   "release_schedule": {
     "2026-12-23": [
       {
@@ -167,209 +768,389 @@
         "period_start": "2026-12-21",
         "period_end": "2026-12-30"
       }
+    ],
+    "2026-12-31": [
+      {
+        "stock_id": "3259",
+        "name": "鑫創",
+        "market": "TPEx",
+        "period_start": "2026-12-24",
+        "period_end": "2026-12-31"
+      },
+      {
+        "stock_id": "7819",
+        "name": "精誠金融",
+        "market": "TPEx",
+        "period_start": "2026-12-24",
+        "period_end": "2026-12-31"
+      }
     ]
   },
   "groups": {
     "資訊服務業": [
       {
-        "stock_id": "6183",
-        "name": "關貿"
+        "stock_id": "8272",
+        "name": "全景軟體"
       },
       {
         "stock_id": "2468",
         "name": "華經"
       },
       {
-        "stock_id": "6590",
-        "name": "普鴻"
-      },
-      {
-        "stock_id": "2471",
-        "name": "資通"
-      },
-      {
         "stock_id": "7767",
         "name": "仁大資訊"
-      },
-      {
-        "stock_id": "6697",
-        "name": "東捷資訊"
-      },
-      {
-        "stock_id": "8272",
-        "name": "全景軟體"
       },
       {
         "stock_id": "5212",
         "name": "凌網"
       },
       {
+        "stock_id": "6148",
+        "name": "驊宏資"
+      },
+      {
+        "stock_id": "6231",
+        "name": "系微"
+      },
+      {
+        "stock_id": "2471",
+        "name": "資通"
+      },
+      {
+        "stock_id": "6697",
+        "name": "東捷資訊"
+      },
+      {
+        "stock_id": "6590",
+        "name": "普鴻"
+      },
+      {
+        "stock_id": "6183",
+        "name": "關貿"
+      },
+      {
         "stock_id": "3029",
         "name": "零壹"
       }
     ],
+    "生技醫療業": [
+      {
+        "stock_id": "6550",
+        "name": "北極星藥業-KY"
+      },
+      {
+        "stock_id": "4174",
+        "name": "浩鼎"
+      },
+      {
+        "stock_id": "4147",
+        "name": "中裕"
+      },
+      {
+        "stock_id": "1795",
+        "name": "美時"
+      },
+      {
+        "stock_id": "4198",
+        "name": "欣大健康"
+      }
+    ],
     "未知": [
       {
-        "stock_id": "729186",
-        "name": "華星光統一61購01"
+        "stock_id": "705481",
+        "name": "亞泰統一62購01"
       },
       {
-        "stock_id": "072377",
-        "name": "友達群益5C購05"
-      },
-      {
-        "stock_id": "711809",
-        "name": "聖暉*永豐64購02"
-      },
-      {
-        "stock_id": "35642",
-        "name": "其陽二"
-      },
-      {
-        "stock_id": "9103",
-        "name": "美德醫療-DR"
-      },
-      {
-        "stock_id": "072632",
-        "name": "南亞富邦62購03"
-      },
-      {
-        "stock_id": "088734",
-        "name": "聯電群益69購01"
-      },
-      {
-        "stock_id": "059222",
-        "name": "景碩統一61購04"
-      },
-      {
-        "stock_id": "056638",
-        "name": "大量統一65購01"
-      },
-      {
-        "stock_id": "062668",
-        "name": "禾伸堂統一64購01"
-      },
-      {
-        "stock_id": "033969",
-        "name": "臻鼎統一5C購01"
-      },
-      {
-        "stock_id": "41981",
-        "name": "欣大健康一"
-      },
-      {
-        "stock_id": "056856",
-        "name": "聯詠統一62購01"
-      },
-      {
-        "stock_id": "063469",
-        "name": "聯茂統一64購06"
-      },
-      {
-        "stock_id": "911868",
-        "name": "同方友友-DR"
-      },
-      {
-        "stock_id": "035335",
-        "name": "京元電統一65購01"
-      },
-      {
-        "stock_id": "086015",
-        "name": "貿聯元大66購08"
-      },
-      {
-        "stock_id": "030493",
-        "name": "希華凱基64購03"
-      },
-      {
-        "stock_id": "079646",
-        "name": "亞翔永豐64購02"
-      },
-      {
-        "stock_id": "059664",
-        "name": "緯穎中信63購01"
+        "stock_id": "071530",
+        "name": "南亞統一64購02"
       },
       {
         "stock_id": "037044",
         "name": "南亞科統一64購01"
       },
       {
-        "stock_id": "7819",
-        "name": "精誠金融"
+        "stock_id": "040615",
+        "name": "一詮統一6A購01"
+      },
+      {
+        "stock_id": "054455",
+        "name": "聯電統一61購06"
+      },
+      {
+        "stock_id": "043892",
+        "name": "旺宏統一6B購01"
+      },
+      {
+        "stock_id": "729186",
+        "name": "華星光統一61購01"
+      },
+      {
+        "stock_id": "054474",
+        "name": "華新科統一61購04"
+      },
+      {
+        "stock_id": "056638",
+        "name": "大量統一65購01"
+      },
+      {
+        "stock_id": "052219",
+        "name": "愛普統一64購02"
+      },
+      {
+        "stock_id": "063469",
+        "name": "聯茂統一64購06"
+      },
+      {
+        "stock_id": "072448",
+        "name": "聯茂富邦63購01"
+      },
+      {
+        "stock_id": "074567",
+        "name": "揚明光國票65購01"
+      },
+      {
+        "stock_id": "033969",
+        "name": "臻鼎統一5C購01"
+      },
+      {
+        "stock_id": "056857",
+        "name": "欣興統一66購01"
+      },
+      {
+        "stock_id": "711809",
+        "name": "聖暉*永豐64購02"
+      },
+      {
+        "stock_id": "076137",
+        "name": "宏致統一67購01"
+      },
+      {
+        "stock_id": "9103",
+        "name": "美德醫療-DR"
+      },
+      {
+        "stock_id": "056856",
+        "name": "聯詠統一62購01"
+      },
+      {
+        "stock_id": "062668",
+        "name": "禾伸堂統一64購01"
       },
       {
         "stock_id": "057648",
         "name": "強茂元大61購01"
       },
       {
-        "stock_id": "705394",
-        "name": "精材統一5C購02"
+        "stock_id": "030493",
+        "name": "希華凱基64購03"
+      },
+      {
+        "stock_id": "080708",
+        "name": "誠美材台新62購01"
+      },
+      {
+        "stock_id": "35642",
+        "name": "其陽二"
+      },
+      {
+        "stock_id": "035335",
+        "name": "京元電統一65購01"
+      },
+      {
+        "stock_id": "911868",
+        "name": "同方友友-DR"
+      },
+      {
+        "stock_id": "059664",
+        "name": "緯穎中信63購01"
+      },
+      {
+        "stock_id": "084627",
+        "name": "T50正2富邦73購01"
+      },
+      {
+        "stock_id": "059222",
+        "name": "景碩統一61購04"
+      },
+      {
+        "stock_id": "053659",
+        "name": "臻鼎統一61購03"
       },
       {
         "stock_id": "911608",
         "name": "明輝-DR"
+      },
+      {
+        "stock_id": "7819",
+        "name": "精誠金融"
+      },
+      {
+        "stock_id": "079646",
+        "name": "亞翔永豐64購02"
+      },
+      {
+        "stock_id": "704106",
+        "name": "精材統一64購01"
+      },
+      {
+        "stock_id": "705394",
+        "name": "精材統一5C購02"
+      },
+      {
+        "stock_id": "072377",
+        "name": "友達群益5C購05"
+      },
+      {
+        "stock_id": "704015",
+        "name": "台燿統一71購01"
+      },
+      {
+        "stock_id": "086015",
+        "name": "貿聯元大66購08"
+      },
+      {
+        "stock_id": "072632",
+        "name": "南亞富邦62購03"
+      },
+      {
+        "stock_id": "41981",
+        "name": "欣大健康一"
+      },
+      {
+        "stock_id": "059421",
+        "name": "景碩統一68購01"
+      },
+      {
+        "stock_id": "088734",
+        "name": "聯電群益69購01"
+      }
+    ],
+    "其他電子業": [
+      {
+        "stock_id": "6215",
+        "name": "和椿"
+      },
+      {
+        "stock_id": "2359",
+        "name": "所羅門"
+      },
+      {
+        "stock_id": "2464",
+        "name": "盟立"
       }
     ],
     "通信網路業": [
+      {
+        "stock_id": "6263",
+        "name": "普萊德"
+      },
       {
         "stock_id": "6416",
         "name": "瑞祺電通"
       },
       {
-        "stock_id": "2345",
-        "name": "智邦"
-      },
-      {
-        "stock_id": "6163",
-        "name": "華電網"
-      },
-      {
-        "stock_id": "3564",
-        "name": "其陽"
-      },
-      {
-        "stock_id": "6285",
-        "name": "啟碁"
-      },
-      {
-        "stock_id": "3558",
-        "name": "神準"
-      },
-      {
-        "stock_id": "3491",
-        "name": "昇達科"
-      },
-      {
-        "stock_id": "6241",
-        "name": "鑫永洋"
+        "stock_id": "3163",
+        "name": "波若威"
       },
       {
         "stock_id": "3704",
         "name": "合勤控"
       },
       {
+        "stock_id": "6241",
+        "name": "鑫永洋"
+      },
+      {
+        "stock_id": "5388",
+        "name": "中磊"
+      },
+      {
+        "stock_id": "3558",
+        "name": "神準"
+      },
+      {
+        "stock_id": "6588",
+        "name": "東典光電"
+      },
+      {
+        "stock_id": "2485",
+        "name": "兆赫"
+      },
+      {
+        "stock_id": "4979",
+        "name": "華星光"
+      },
+      {
+        "stock_id": "3491",
+        "name": "昇達科"
+      },
+      {
+        "stock_id": "3564",
+        "name": "其陽"
+      },
+      {
+        "stock_id": "2345",
+        "name": "智邦"
+      },
+      {
+        "stock_id": "6285",
+        "name": "啟碁"
+      },
+      {
+        "stock_id": "6245",
+        "name": "立端"
+      },
+      {
         "stock_id": "7717",
         "name": "萊德光電-KY"
+      },
+      {
+        "stock_id": "3596",
+        "name": "智易"
+      },
+      {
+        "stock_id": "6163",
+        "name": "華電網"
       }
     ],
     "數位雲端": [
       {
-        "stock_id": "7765",
-        "name": "中華資安"
+        "stock_id": "6865",
+        "name": "偉康科技"
       },
       {
         "stock_id": "6614",
         "name": "資拓宏宇"
       },
       {
+        "stock_id": "7547",
+        "name": "碩網"
+      },
+      {
+        "stock_id": "7765",
+        "name": "中華資安"
+      },
+      {
         "stock_id": "7823",
         "name": "奧義賽博-KY創"
+      },
+      {
+        "stock_id": "6910",
+        "name": "德鴻"
+      },
+      {
+        "stock_id": "6690",
+        "name": "安碁資訊"
       }
     ],
     "電子零組件業": [
       {
-        "stock_id": "3026",
-        "name": "禾伸堂"
+        "stock_id": "2492",
+        "name": "華新科"
+      },
+      {
+        "stock_id": "3715",
+        "name": "定穎投控"
       },
       {
         "stock_id": "2313",
@@ -384,22 +1165,30 @@
         "name": "騰輝電子-KY"
       },
       {
-        "stock_id": "2492",
-        "name": "華新科"
-      },
-      {
         "stock_id": "3533",
         "name": "嘉澤"
+      },
+      {
+        "stock_id": "2383",
+        "name": "台光電"
+      },
+      {
+        "stock_id": "3026",
+        "name": "禾伸堂"
       }
     ],
     "電腦及週邊設備業": [
       {
-        "stock_id": "8050",
-        "name": "廣積"
+        "stock_id": "6166",
+        "name": "凌華"
       },
       {
         "stock_id": "8234",
         "name": "新漢"
+      },
+      {
+        "stock_id": "4916",
+        "name": "事欣科"
       },
       {
         "stock_id": "5490",
@@ -410,30 +1199,86 @@
         "name": "麗臺"
       },
       {
-        "stock_id": "6166",
-        "name": "凌華"
+        "stock_id": "8050",
+        "name": "廣積"
+      }
+    ],
+    "半導體業": [
+      {
+        "stock_id": "4968",
+        "name": "立積"
       },
       {
-        "stock_id": "4916",
-        "name": "事欣科"
+        "stock_id": "6510",
+        "name": "精測"
+      },
+      {
+        "stock_id": "3105",
+        "name": "穩懋"
+      },
+      {
+        "stock_id": "6223",
+        "name": "旺矽"
+      },
+      {
+        "stock_id": "3529",
+        "name": "力旺"
+      },
+      {
+        "stock_id": "3189",
+        "name": "景碩"
+      },
+      {
+        "stock_id": "3035",
+        "name": "智原"
+      },
+      {
+        "stock_id": "3259",
+        "name": "鑫創"
+      },
+      {
+        "stock_id": "3661",
+        "name": "世芯-KY"
+      },
+      {
+        "stock_id": "5269",
+        "name": "祥碩"
+      },
+      {
+        "stock_id": "4919",
+        "name": "新唐"
+      },
+      {
+        "stock_id": "6423",
+        "name": "億而得"
+      },
+      {
+        "stock_id": "3450",
+        "name": "聯鈞"
+      }
+    ],
+    "其他業": [
+      {
+        "stock_id": "6199",
+        "name": "天品"
+      },
+      {
+        "stock_id": "8033",
+        "name": "雷虎"
+      },
+      {
+        "stock_id": "8932",
+        "name": "智通*"
       }
     ],
     "電機機械": [
       {
-        "stock_id": "4576",
-        "name": "大銀微系統"
-      },
-      {
-        "stock_id": "4571",
-        "name": "鈞興-KY"
-      },
-      {
-        "stock_id": "4540",
-        "name": "全球傳動"
-      },
-      {
         "stock_id": "7750",
         "name": "新代"
+      },
+      {
+        "stock_id": "8996",
+        "name": "高力"
       },
       {
         "stock_id": "2049",
@@ -448,76 +1293,16 @@
         "name": "健椿"
       },
       {
-        "stock_id": "8996",
-        "name": "高力"
-      }
-    ],
-    "半導體業": [
-      {
-        "stock_id": "6423",
-        "name": "億而得"
+        "stock_id": "4576",
+        "name": "大銀微系統"
       },
       {
-        "stock_id": "3529",
-        "name": "力旺"
+        "stock_id": "4571",
+        "name": "鈞興-KY"
       },
       {
-        "stock_id": "3661",
-        "name": "世芯-KY"
-      },
-      {
-        "stock_id": "3189",
-        "name": "景碩"
-      },
-      {
-        "stock_id": "5269",
-        "name": "祥碩"
-      },
-      {
-        "stock_id": "3259",
-        "name": "鑫創"
-      },
-      {
-        "stock_id": "3035",
-        "name": "智原"
-      }
-    ],
-    "生技醫療業": [
-      {
-        "stock_id": "6550",
-        "name": "北極星藥業-KY"
-      },
-      {
-        "stock_id": "1795",
-        "name": "美時"
-      },
-      {
-        "stock_id": "4198",
-        "name": "欣大健康"
-      }
-    ],
-    "其他業": [
-      {
-        "stock_id": "8033",
-        "name": "雷虎"
-      },
-      {
-        "stock_id": "8932",
-        "name": "智通*"
-      }
-    ],
-    "其他電子業": [
-      {
-        "stock_id": "2359",
-        "name": "所羅門"
-      },
-      {
-        "stock_id": "6215",
-        "name": "和椿"
-      },
-      {
-        "stock_id": "2464",
-        "name": "盟立"
+        "stock_id": "4540",
+        "name": "全球傳動"
       }
     ]
   },
@@ -1617,8 +2402,19 @@
       "type": "attention",
       "stock_id": "030493",
       "name": "希華凱基64購03",
+      "announce_date": "2026-12-23",
+      "count": "3",
+      "reason": "最近六個營業日累積收盤價漲幅達35.55%﹝第一款﹞。",
+      "close": "5.85",
+      "label": "030493"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "030493",
+      "name": "希華凱基64購03",
       "announce_date": "2026-12-17",
-      "count": "2",
+      "count": "3",
       "reason": "最近六個營業日累積收盤價漲幅達46.20%﹝第一款﹞。",
       "close": "3.71",
       "label": "030493"
@@ -1629,7 +2425,7 @@
       "stock_id": "030493",
       "name": "希華凱基64購03",
       "announce_date": "2026-12-15",
-      "count": "2",
+      "count": "3",
       "reason": "最近六個營業日累積收盤價漲幅達36.80%﹝第一款﹞。",
       "close": "3.15",
       "label": "030493"
@@ -2022,6 +2818,28 @@
     {
       "market": "TWSE",
       "type": "attention",
+      "stock_id": "040615",
+      "name": "一詮統一6A購01",
+      "announce_date": "2026-12-23",
+      "count": "1",
+      "reason": "最近六個營業日累積收盤價跌幅達37.71%﹝第一款﹞。",
+      "close": "1.16",
+      "label": "040615 一詮統一6A購01"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "043892",
+      "name": "旺宏統一6B購01",
+      "announce_date": "2026-12-23",
+      "count": "1",
+      "reason": "最近六個營業日累積收盤價跌幅達36.89%﹝第一款﹞。",
+      "close": "1.10",
+      "label": "043892 旺宏統一6B購01"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
       "stock_id": "044795",
       "name": "國巨統一6B購03",
       "announce_date": "2026-11-12",
@@ -2123,8 +2941,19 @@
       "type": "attention",
       "stock_id": "052219",
       "name": "愛普統一64購02",
+      "announce_date": "2026-12-23",
+      "count": "2",
+      "reason": "最近六個營業日累積收盤價跌幅達40.67%﹝第一款﹞。",
+      "close": "1.07",
+      "label": "052219 愛普統一64購02"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "052219",
+      "name": "愛普統一64購02",
       "announce_date": "2026-11-13",
-      "count": "1",
+      "count": "2",
       "reason": "最近六個營業日累積收盤價漲幅達33.94%﹝第一款﹞。",
       "close": "1.88",
       "label": "052219 愛普統一64購02"
@@ -2286,6 +3115,17 @@
     {
       "market": "TWSE",
       "type": "attention",
+      "stock_id": "053659",
+      "name": "臻鼎統一61購03",
+      "announce_date": "2026-12-23",
+      "count": "1",
+      "reason": "最近六個營業日累積收盤價跌幅達47.31%﹝第一款﹞。",
+      "close": "1.13",
+      "label": "053659 臻鼎統一61購03"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
       "stock_id": "053761",
       "name": "南電群益61購01",
       "announce_date": "2026-11-27",
@@ -2293,6 +3133,28 @@
       "reason": "最近六個營業日累積收盤價跌幅達35.34%﹝第一款﹞。",
       "close": "4.05",
       "label": "053761 南電群益61購01"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "054455",
+      "name": "聯電統一61購06",
+      "announce_date": "2026-12-23",
+      "count": "1",
+      "reason": "最近六個營業日累積收盤價跌幅達42.08%﹝第一款﹞。",
+      "close": "0.32",
+      "label": "054455 聯電統一61購06"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "054474",
+      "name": "華新科統一61購04",
+      "announce_date": "2026-12-23",
+      "count": "1",
+      "reason": "最近六個營業日累積收盤價跌幅達38.94%﹝第一款﹞。",
+      "close": "0.66",
+      "label": "054474 華新科統一61購04"
     },
     {
       "market": "TWSE",
@@ -2440,6 +3302,17 @@
     {
       "market": "TWSE",
       "type": "attention",
+      "stock_id": "056857",
+      "name": "欣興統一66購01",
+      "announce_date": "2026-12-23",
+      "count": "1",
+      "reason": "最近六個營業日累積收盤價跌幅達48.00%﹝第一款﹞。",
+      "close": "1.86",
+      "label": "056857 欣興統一66購01"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
       "stock_id": "057648",
       "name": "強茂元大61購01",
       "announce_date": "2026-12-22",
@@ -2469,6 +3342,17 @@
       "reason": "最近六個營業日累積收盤價跌幅達36.92%﹝第一款﹞。",
       "close": "1.44",
       "label": "059222 景碩統一61購04"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "059421",
+      "name": "景碩統一68購01",
+      "announce_date": "2026-12-23",
+      "count": "1",
+      "reason": "最近六個營業日累積收盤價跌幅達47.50%﹝第一款﹞。",
+      "close": "1.11",
+      "label": "059421 景碩統一68購01"
     },
     {
       "market": "TWSE",
@@ -2585,8 +3469,19 @@
       "type": "attention",
       "stock_id": "063469",
       "name": "聯茂統一64購06",
+      "announce_date": "2026-12-23",
+      "count": "2",
+      "reason": "最近六個營業日累積收盤價跌幅達44.03%﹝第一款﹞。",
+      "close": "1.76",
+      "label": "063469"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "063469",
+      "name": "聯茂統一64購06",
       "announce_date": "2026-12-22",
-      "count": "1",
+      "count": "2",
       "reason": "最近六個營業日累積收盤價跌幅達37.15%﹝第一款﹞。",
       "close": "2.18",
       "label": "063469"
@@ -2880,6 +3775,17 @@
     {
       "market": "TWSE",
       "type": "attention",
+      "stock_id": "071530",
+      "name": "南亞統一64購02",
+      "announce_date": "2026-12-23",
+      "count": "1",
+      "reason": "最近六個營業日累積收盤價跌幅達38.65%﹝第一款﹞。",
+      "close": "2.63",
+      "label": "071530"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
       "stock_id": "071626",
       "name": "聯茂國票61購02",
       "announce_date": "2026-11-09",
@@ -3078,6 +3984,17 @@
     {
       "market": "TWSE",
       "type": "attention",
+      "stock_id": "072448",
+      "name": "聯茂富邦63購01",
+      "announce_date": "2026-12-23",
+      "count": "1",
+      "reason": "最近六個營業日累積收盤價跌幅達39.09%﹝第一款﹞。",
+      "close": "0.84",
+      "label": "072448"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
       "stock_id": "072632",
       "name": "南亞富邦62購03",
       "announce_date": "2026-12-22",
@@ -3166,6 +4083,17 @@
     {
       "market": "TWSE",
       "type": "attention",
+      "stock_id": "074567",
+      "name": "揚明光國票65購01",
+      "announce_date": "2026-12-23",
+      "count": "1",
+      "reason": "最近六個營業日累積收盤價漲幅達43.41%﹝第一款﹞。",
+      "close": "0.64",
+      "label": "074567"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
       "stock_id": "074692",
       "name": "大立光元大61購16",
       "announce_date": "2026-11-18",
@@ -3195,6 +4123,17 @@
       "reason": "最近六個營業日累積收盤價跌幅達32.05%﹝第一款﹞。",
       "close": "2.27",
       "label": "074692"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "076137",
+      "name": "宏致統一67購01",
+      "announce_date": "2026-12-23",
+      "count": "1",
+      "reason": "最近六個營業日累積收盤價跌幅達38.42%﹝第一款﹞。",
+      "close": "0.81",
+      "label": "076137"
     },
     {
       "market": "TWSE",
@@ -3300,8 +4239,19 @@
       "type": "attention",
       "stock_id": "080708",
       "name": "誠美材台新62購01",
+      "announce_date": "2026-12-23",
+      "count": "4",
+      "reason": "最近六個營業日累積收盤價漲幅達36.61%﹝第一款﹞。",
+      "close": "3.67",
+      "label": "080708"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "080708",
+      "name": "誠美材台新62購01",
       "announce_date": "2026-11-27",
-      "count": "3",
+      "count": "4",
       "reason": "最近六個營業日累積收盤價漲幅達40.13%﹝第一款﹞。",
       "close": "3.49",
       "label": "080708"
@@ -3312,7 +4262,7 @@
       "stock_id": "080708",
       "name": "誠美材台新62購01",
       "announce_date": "2026-11-26",
-      "count": "3",
+      "count": "4",
       "reason": "最近六個營業日累積收盤價漲幅達43.23%﹝第一款﹞。",
       "close": "3.21",
       "label": "080708"
@@ -3323,7 +4273,7 @@
       "stock_id": "080708",
       "name": "誠美材台新62購01",
       "announce_date": "2026-11-18",
-      "count": "3",
+      "count": "4",
       "reason": "最近六個營業日累積收盤價跌幅達34.19%﹝第一款﹞。",
       "close": "1.14",
       "label": "080708"
@@ -3426,6 +4376,17 @@
       "reason": "最近六個營業日累積收盤價漲幅達34.42%﹝第一款﹞。",
       "close": "0.73",
       "label": "084504"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "084627",
+      "name": "T50正2富邦73購01",
+      "announce_date": "2026-12-23",
+      "count": "1",
+      "reason": "最近六個營業日累積收盤價漲幅達45.47%﹝第一款﹞。",
+      "close": "4.05",
+      "label": "084627"
     },
     {
       "market": "TWSE",
@@ -4774,8 +5735,19 @@
       "type": "attention",
       "stock_id": "2254",
       "name": "巨鎧精密-創",
+      "announce_date": "2026-12-23",
+      "count": "11",
+      "reason": "12月23日之本益比為負值，且股價淨值比為9.83。另當日週轉率為 5.28%，暨群益證券商成交買進金額達新臺幣壹億元以上，且占當日該有價證券總成交金額比率為26.31%。且其股價淨值比較該類股股價淨值比四倍以上﹝第六款﹞。",
+      "close": "137.00",
+      "label": "2254 巨鎧精密-創"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "2254",
+      "name": "巨鎧精密-創",
       "announce_date": "2026-12-22",
-      "count": "10",
+      "count": "11",
       "reason": "12月22日之本益比為負值，且股價淨值比為9.80。另當日週轉率為 5.98%，暨凱基證券商成交買進金額達新臺幣壹億元以上，且占當日該有價證券總成交金額比率為27.70%。單一投資人當日買進該有價證券之成交金額占當日該有價證券總成交金額比率10%以上，且達新台幣壹億元以上。且其股價淨值比較該類股股價淨值比四倍以上﹝第六款﹞。",
       "close": "136.50",
       "label": "2254 巨鎧精密-創"
@@ -4786,7 +5758,7 @@
       "stock_id": "2254",
       "name": "巨鎧精密-創",
       "announce_date": "2026-12-21",
-      "count": "10",
+      "count": "11",
       "reason": "12月21日之本益比為負值，且股價淨值比為9.73。另當日週轉率為 5.64%，且其股價淨值比較該類股股價淨值比四倍以上﹝第六款﹞。",
       "close": "135.50",
       "label": "2254 巨鎧精密-創"
@@ -4797,7 +5769,7 @@
       "stock_id": "2254",
       "name": "巨鎧精密-創",
       "announce_date": "2026-12-08",
-      "count": "10",
+      "count": "11",
       "reason": "12月08日之本益比為負值，且股價淨值比為8.61。另當日週轉率為 6.12%，暨台灣摩根證券商成交買進金額達新臺幣壹億元以上，且占當日該有價證券總成交金額比率為22.63%。單一投資人當日賣出該有價證券之成交金額占當日該有價證券總成交金額比率10%以上，且達新台幣壹億元以上。且其股價淨值比較該類股股價淨值比四倍以上﹝第六款﹞。",
       "close": "120.00",
       "label": "2254 巨鎧精密-創"
@@ -4808,7 +5780,7 @@
       "stock_id": "2254",
       "name": "巨鎧精密-創",
       "announce_date": "2026-11-25",
-      "count": "10",
+      "count": "11",
       "reason": "11月25日之本益比為負值，且股價淨值比為7.86。另當日週轉率為 6.66%，暨群益證券商成交買進金額達新臺幣壹億元以上，且占當日該有價證券總成交金額比率為25.36%。且其股價淨值比較該類股股價淨值比四倍以上﹝第六款﹞。",
       "close": "109.50",
       "label": "2254 巨鎧精密-創"
@@ -4819,7 +5791,7 @@
       "stock_id": "2254",
       "name": "巨鎧精密-創",
       "announce_date": "2026-11-23",
-      "count": "10",
+      "count": "11",
       "reason": "11月23日之本益比為負值，且股價淨值比為7.90。另當日週轉率為 5.44%，暨兆豐證券商成交賣出金額達新臺幣壹億元以上，且占當日該有價證券總成交金額比率為38.53%。單一投資人當日賣出該有價證券之成交金額占當日該有價證券總成交金額比率10%以上，且達新台幣壹億元以上。且其股價淨值比較該類股股價淨值比四倍以上﹝第六款﹞。",
       "close": "110.00",
       "label": "2254 巨鎧精密-創"
@@ -4830,7 +5802,7 @@
       "stock_id": "2254",
       "name": "巨鎧精密-創",
       "announce_date": "2026-11-19",
-      "count": "10",
+      "count": "11",
       "reason": "11月19日之本益比為負值，且股價淨值比為7.90。另當日週轉率為 5.61%，且其股價淨值比較該類股股價淨值比四倍以上﹝第六款﹞。",
       "close": "110.00",
       "label": "2254 巨鎧精密-創"
@@ -4841,7 +5813,7 @@
       "stock_id": "2254",
       "name": "巨鎧精密-創",
       "announce_date": "2026-11-17",
-      "count": "10",
+      "count": "11",
       "reason": "11月17日之本益比為負值，且股價淨值比為7.86。另當日週轉率為 5.00%，單一投資人當日買進該有價證券之成交金額占當日該有價證券總成交金額比率10%以上，且達新台幣壹億元以上。且其股價淨值比較該類股股價淨值比四倍以上﹝第六款﹞。",
       "close": "109.50",
       "label": "2254 巨鎧精密-創"
@@ -4852,7 +5824,7 @@
       "stock_id": "2254",
       "name": "巨鎧精密-創",
       "announce_date": "2026-11-12",
-      "count": "10",
+      "count": "11",
       "reason": "11月12日之本益比為負值，且股價淨值比為7.90。另當日週轉率為 5.34%，暨群益證券商成交買進金額達新臺幣壹億元以上，且占當日該有價證券總成交金額比率為27.25%。且其股價淨值比較該類股股價淨值比四倍以上﹝第六款﹞。",
       "close": "110.00",
       "label": "2254 巨鎧精密-創"
@@ -4863,7 +5835,7 @@
       "stock_id": "2254",
       "name": "巨鎧精密-創",
       "announce_date": "2026-11-09",
-      "count": "10",
+      "count": "11",
       "reason": "11月09日之本益比為負值，且股價淨值比為7.93。另當日週轉率為 5.68%，暨國票綜合證券商成交買進金額達新臺幣壹億元以上，且占當日該有價證券總成交金額比率為28.63%。單一投資人當日賣出該有價證券之成交金額占當日該有價證券總成交金額比率10%以上，且達新台幣壹億元以上。且其股價淨值比較該類股股價淨值比四倍以上﹝第六款﹞。",
       "close": "110.50",
       "label": "2254 巨鎧精密-創"
@@ -4874,7 +5846,7 @@
       "stock_id": "2254",
       "name": "巨鎧精密-創",
       "announce_date": "2026-11-06",
-      "count": "10",
+      "count": "11",
       "reason": "11月06日之本益比為負值，且股價淨值比為7.90。另當日週轉率為 5.88%，暨國票綜合證券商成交賣出金額達新臺幣壹億元以上，且占當日該有價證券總成交金額比率為34.07%。單一投資人當日買進該有價證券之成交金額占當日該有價證券總成交金額比率10%以上，且達新台幣壹億元以上。且其股價淨值比較該類股股價淨值比四倍以上﹝第六款﹞。",
       "close": "110.00",
       "label": "2254 巨鎧精密-創"
@@ -5621,8 +6593,19 @@
       "type": "attention",
       "stock_id": "2383",
       "name": "台光電",
+      "announce_date": "2026-12-23",
+      "count": "6",
+      "reason": "六個營業日起迄兩個營業日收盤價價差達685.00元且當日收盤價為最近六個營業日收盤價最低者<font color='#FF0000'>﹝第十一款﹞</font>。",
+      "close": "3090.00",
+      "label": "2383 台光電"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "2383",
+      "name": "台光電",
       "announce_date": "2026-12-11",
-      "count": "5",
+      "count": "6",
       "reason": "六個營業日起迄兩個營業日收盤價價差達880.00元且當日收盤價為最近六個營業日收盤價最低者<font color='#FF0000'>﹝第十一款﹞</font>。",
       "close": "3590.00",
       "label": "2383 台光電"
@@ -5633,7 +6616,7 @@
       "stock_id": "2383",
       "name": "台光電",
       "announce_date": "2026-11-30",
-      "count": "5",
+      "count": "6",
       "reason": "最近六個營業日累積收盤價漲幅達36.23%。且六個營業日起迄兩個營業日收盤價價差達875.00元﹝第一款﹞。六個營業日起迄兩個營業日收盤價價差達875.00元且當日收盤價為最近六個營業日收盤價最高者<font color='#FF0000'>﹝第十一款﹞</font>。",
       "close": "3965.00",
       "label": "2383 台光電"
@@ -5644,7 +6627,7 @@
       "stock_id": "2383",
       "name": "台光電",
       "announce_date": "2026-11-17",
-      "count": "5",
+      "count": "6",
       "reason": "六個營業日起迄兩個營業日收盤價價差達825.00元且當日收盤價為最近六個營業日收盤價最低者<font color='#FF0000'>﹝第十一款﹞</font>。",
       "close": "3540.00",
       "label": "2383 台光電"
@@ -5655,7 +6638,7 @@
       "stock_id": "2383",
       "name": "台光電",
       "announce_date": "2026-11-05",
-      "count": "5",
+      "count": "6",
       "reason": "六個營業日起迄兩個營業日收盤價價差達910.00元且當日收盤價為最近六個營業日收盤價最低者<font color='#FF0000'>﹝第十一款﹞</font>。",
       "close": "4100.00",
       "label": "2383 台光電"
@@ -5666,7 +6649,7 @@
       "stock_id": "2383",
       "name": "台光電",
       "announce_date": "2026-10-06",
-      "count": "5",
+      "count": "6",
       "reason": "六個營業日起迄兩個營業日收盤價價差達1075.00 元且當日收盤價為最近六個營業日收盤價最高者<font color='#FF0000'>﹝第十一款﹞</font>。",
       "close": "5995.00",
       "label": "2383 台光電"
@@ -6578,8 +7561,19 @@
       "type": "attention",
       "stock_id": "2468",
       "name": "華經",
+      "announce_date": "2026-12-23",
+      "count": "21",
+      "reason": "最近六個營業日之累積週轉率為403.55% 。且12月23日之週轉率為55.96%<font color='#FF0000'>﹝第十款﹞</font>。",
+      "close": "70.00",
+      "label": "2468 華經"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "2468",
+      "name": "華經",
       "announce_date": "2026-12-17",
-      "count": "20",
+      "count": "21",
       "reason": "12月16日之最近六個營業日之當日沖銷成交量占最近六個營業日總成交量比率88.74%，且12月16日當日沖銷成交量占該日總成交量比率89.40%<font color='#FF0000'>﹝第十三款﹞</font>。",
       "close": "74.30",
       "label": "2468 華經"
@@ -6590,7 +7584,7 @@
       "stock_id": "2468",
       "name": "華經",
       "announce_date": "2026-12-16",
-      "count": "20",
+      "count": "21",
       "reason": "12月15日之最近六個營業日之當日沖銷成交量占最近六個營業日總成交量比率88.01%，且12月15日當日沖銷成交量占該日總成交量比率91.57%<font color='#FF0000'>﹝第十三款﹞</font>。",
       "close": "70.70",
       "label": "2468 華經"
@@ -6601,7 +7595,7 @@
       "stock_id": "2468",
       "name": "華經",
       "announce_date": "2026-12-15",
-      "count": "20",
+      "count": "21",
       "reason": "最近六個營業日之累積週轉率為421.25% 。且12月15日之週轉率為112.51% <font color='#FF0000'>﹝第十款﹞</font>。",
       "close": "73.00",
       "label": "2468 華經"
@@ -6612,7 +7606,7 @@
       "stock_id": "2468",
       "name": "華經",
       "announce_date": "2026-12-08",
-      "count": "20",
+      "count": "21",
       "reason": "12月07日之最近六個營業日之當日沖銷成交量占最近六個營業日總成交量比率80.58%，且12月07日當日沖銷成交量占該日總成交量比率87.23%<font color='#FF0000'>﹝第十三款﹞</font>。",
       "close": "68.10",
       "label": "2468 華經"
@@ -6623,7 +7617,7 @@
       "stock_id": "2468",
       "name": "華經",
       "announce_date": "2026-12-07",
-      "count": "20",
+      "count": "21",
       "reason": "最近六個營業日之累積週轉率為432.03% 。且12月07日之週轉率為114.68% <font color='#FF0000'>﹝第十款﹞</font>。",
       "close": "72.50",
       "label": "2468 華經"
@@ -6634,7 +7628,7 @@
       "stock_id": "2468",
       "name": "華經",
       "announce_date": "2026-12-01",
-      "count": "20",
+      "count": "21",
       "reason": "11月30日之最近六個營業日之當日沖銷成交量占最近六個營業日總成交量比率84.79%，且11月30日當日沖銷成交量占該日總成交量比率81.42%<font color='#FF0000'>﹝第十三款﹞</font>。",
       "close": "71.30",
       "label": "2468 華經"
@@ -6645,7 +7639,7 @@
       "stock_id": "2468",
       "name": "華經",
       "announce_date": "2026-11-30",
-      "count": "20",
+      "count": "21",
       "reason": "最近六個營業日之累積週轉率為373.20% 。且11月30日之週轉率為53.18%<font color='#FF0000'>﹝第十款﹞</font>。",
       "close": "66.80",
       "label": "2468 華經"
@@ -6656,7 +7650,7 @@
       "stock_id": "2468",
       "name": "華經",
       "announce_date": "2026-11-23",
-      "count": "20",
+      "count": "21",
       "reason": "11月20日之最近六個營業日之當日沖銷成交量占最近六個營業日總成交量比率80.97%，且11月20日當日沖銷成交量占該日總成交量比率90.07%<font color='#FF0000'>﹝第十三款﹞</font>。",
       "close": "64.90",
       "label": "2468 華經"
@@ -6667,7 +7661,7 @@
       "stock_id": "2468",
       "name": "華經",
       "announce_date": "2026-11-20",
-      "count": "20",
+      "count": "21",
       "reason": "最近六個營業日之累積週轉率為343.56% 。且11月20日之週轉率為126.79% <font color='#FF0000'>﹝第十款﹞</font>。11月19日之最近六個營業日之當日沖銷成交量占最近六個營業日總成交量比率76.77%，且11月19日當日沖銷成交量占該日總成交量比率89.45%<font color='#FF0000'>﹝第十三款﹞</font>。",
       "close": "69.10",
       "label": "2468 華經"
@@ -6678,7 +7672,7 @@
       "stock_id": "2468",
       "name": "華經",
       "announce_date": "2026-11-19",
-      "count": "20",
+      "count": "21",
       "reason": "最近六個營業日之累積週轉率為263.91% 。且11月19日之週轉率為103.07% <font color='#FF0000'>﹝第十款﹞</font>。",
       "close": "62.90",
       "label": "2468 華經"
@@ -6689,7 +7683,7 @@
       "stock_id": "2468",
       "name": "華經",
       "announce_date": "2026-11-12",
-      "count": "20",
+      "count": "21",
       "reason": "11月11日之最近六個營業日之當日沖銷成交量占最近六個營業日總成交量比率83.20%，且11月11日當日沖銷成交量占該日總成交量比率87.10%<font color='#FF0000'>﹝第十三款﹞</font>。",
       "close": "67.50",
       "label": "2468 華經"
@@ -6700,7 +7694,7 @@
       "stock_id": "2468",
       "name": "華經",
       "announce_date": "2026-11-11",
-      "count": "20",
+      "count": "21",
       "reason": "最近六個營業日之累積週轉率為390.01% 。且11月11日之週轉率為81.81%<font color='#FF0000'>﹝第十款﹞</font>。",
       "close": "68.30",
       "label": "2468 華經"
@@ -6711,7 +7705,7 @@
       "stock_id": "2468",
       "name": "華經",
       "announce_date": "2026-11-04",
-      "count": "20",
+      "count": "21",
       "reason": "11月03日之最近六個營業日之當日沖銷成交量占最近六個營業日總成交量比率79.11%，且11月03日當日沖銷成交量占該日總成交量比率84.46%<font color='#FF0000'>﹝第十三款﹞</font>。",
       "close": "60.80",
       "label": "2468 華經"
@@ -6722,7 +7716,7 @@
       "stock_id": "2468",
       "name": "華經",
       "announce_date": "2026-11-03",
-      "count": "20",
+      "count": "21",
       "reason": "最近六個營業日之累積週轉率為241.59% 。且11月03日之週轉率為87.56%<font color='#FF0000'>﹝第十款﹞</font>。",
       "close": "55.30",
       "label": "2468 華經"
@@ -6733,7 +7727,7 @@
       "stock_id": "2468",
       "name": "華經",
       "announce_date": "2026-10-28",
-      "count": "20",
+      "count": "21",
       "reason": "10月27日之最近六個營業日之當日沖銷成交量占最近六個營業日總成交量比率69.54%，且10月27日當日沖銷成交量占該日總成交量比率80.49%<font color='#FF0000'>﹝第十三款﹞</font>。",
       "close": "55.10",
       "label": "2468 華經"
@@ -6744,7 +7738,7 @@
       "stock_id": "2468",
       "name": "華經",
       "announce_date": "2026-10-27",
-      "count": "20",
+      "count": "21",
       "reason": "最近六個營業日之累積週轉率為157.51% 。且10月27日之週轉率為48.08%<font color='#FF0000'>﹝第十款﹞</font>。",
       "close": "55.00",
       "label": "2468 華經"
@@ -6755,7 +7749,7 @@
       "stock_id": "2468",
       "name": "華經",
       "announce_date": "2026-10-22",
-      "count": "20",
+      "count": "21",
       "reason": "最近六個營業日之累積週轉率為128.67% 。且10月22日之週轉率為30.73%<font color='#FF0000'>﹝第十款﹞</font>。",
       "close": "55.00",
       "label": "2468 華經"
@@ -6766,7 +7760,7 @@
       "stock_id": "2468",
       "name": "華經",
       "announce_date": "2026-10-20",
-      "count": "20",
+      "count": "21",
       "reason": "10月19日之最近六個營業日之當日沖銷成交量占最近六個營業日總成交量比率66.57%，且10月19日當日沖銷成交量占該日總成交量比率71.63%<font color='#FF0000'>﹝第十三款﹞</font>。",
       "close": "48.75",
       "label": "2468 華經"
@@ -6777,7 +7771,7 @@
       "stock_id": "2468",
       "name": "華經",
       "announce_date": "2026-10-14",
-      "count": "20",
+      "count": "21",
       "reason": "10月13日之最近六個營業日之當日沖銷成交量占最近六個營業日總成交量比率60.89%，且10月13日當日沖銷成交量占該日總成交量比率72.75%<font color='#FF0000'>﹝第十三款﹞</font>。",
       "close": "46.15",
       "label": "2468 華經"
@@ -6788,7 +7782,7 @@
       "stock_id": "2468",
       "name": "華經",
       "announce_date": "2026-10-13",
-      "count": "20",
+      "count": "21",
       "reason": "最近六個營業日之累積週轉率為58.58%。且10月13日之週轉率為25.54%<font color='#FF0000'>﹝第十款﹞</font>。",
       "close": "46.35",
       "label": "2468 華經"
@@ -7073,8 +8067,19 @@
       "type": "attention",
       "stock_id": "2485",
       "name": "兆赫",
+      "announce_date": "2026-12-23",
+      "count": "5",
+      "reason": "12月22日之最近六個營業日之當日沖銷成交量占最近六個營業日總成交量比率65.32%，且12月22日當日沖銷成交量占該日總成交量比率74.65%<font color='#FF0000'>﹝第十三款﹞</font>。",
+      "close": "38.00",
+      "label": "2485 兆赫"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "2485",
+      "name": "兆赫",
       "announce_date": "2026-12-04",
-      "count": "4",
+      "count": "5",
       "reason": "最近六個營業日累積收盤價漲幅達34.04%﹝第一款﹞。",
       "close": "36.35",
       "label": "2485 兆赫"
@@ -7085,7 +8090,7 @@
       "stock_id": "2485",
       "name": "兆赫",
       "announce_date": "2026-12-03",
-      "count": "4",
+      "count": "5",
       "reason": "最近六個營業日累積收盤價漲幅達46.02%﹝第一款﹞。12月02日之最近六個營業日之當日沖銷成交量占最近六個營業日總成交量比率60.63%，且12月02日當日沖銷成交量占該日總成交量比率69.60%<font color='#FF0000'>﹝第十三款﹞</font>。",
       "close": "37.15",
       "label": "2485 兆赫"
@@ -7096,7 +8101,7 @@
       "stock_id": "2485",
       "name": "兆赫",
       "announce_date": "2026-12-02",
-      "count": "4",
+      "count": "5",
       "reason": "最近六個營業日累積收盤價漲幅達33.73%﹝第一款﹞。且12月02日之成交量為最近六十個營業日日平均成交量之8.47倍﹝第三款﹞。且12月02日之週轉率為14.17%﹝第四款﹞。",
       "close": "36.25",
       "label": "2485 兆赫"
@@ -7107,7 +8112,7 @@
       "stock_id": "2485",
       "name": "兆赫",
       "announce_date": "2026-12-01",
-      "count": "4",
+      "count": "5",
       "reason": "最近六個營業日累積收盤價漲幅達39.67%﹝第一款﹞。",
       "close": "34.85",
       "label": "2485 兆赫"
@@ -8723,8 +9728,19 @@
       "type": "attention",
       "stock_id": "3450",
       "name": "聯鈞",
+      "announce_date": "2026-12-23",
+      "count": "8",
+      "reason": "12月22日之最近六個營業日之當日沖銷成交量占最近六個營業日總成交量比率64.78%，且12月22日當日沖銷成交量占該日總成交量比率68.55%<font color='#FF0000'>﹝第十三款﹞</font>。",
+      "close": "248.50",
+      "label": "3450 聯鈞"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "3450",
+      "name": "聯鈞",
       "announce_date": "2026-12-02",
-      "count": "7",
+      "count": "8",
       "reason": "12月01日之最近六個營業日之當日沖銷成交量占最近六個營業日總成交量比率62.12%，且12月01日當日沖銷成交量占該日總成交量比率66.15%<font color='#FF0000'>﹝第十三款﹞</font>。",
       "close": "305.00",
       "label": "3450 聯鈞"
@@ -8735,7 +9751,7 @@
       "stock_id": "3450",
       "name": "聯鈞",
       "announce_date": "2026-11-26",
-      "count": "7",
+      "count": "8",
       "reason": "11月25日之最近六個營業日之當日沖銷成交量占最近六個營業日總成交量比率62.07%，且11月25日當日沖銷成交量占該日總成交量比率71.70%<font color='#FF0000'>﹝第十三款﹞</font>。",
       "close": "292.00",
       "label": "3450 聯鈞"
@@ -8746,7 +9762,7 @@
       "stock_id": "3450",
       "name": "聯鈞",
       "announce_date": "2026-11-06",
-      "count": "7",
+      "count": "8",
       "reason": "最近六個營業日累積收盤價跌幅達32.03%。且六個營業日起迄兩個營業日收盤價價差達100.00元﹝第一款﹞。",
       "close": "309.00",
       "label": "3450 聯鈞"
@@ -8757,7 +9773,7 @@
       "stock_id": "3450",
       "name": "聯鈞",
       "announce_date": "2026-10-15",
-      "count": "7",
+      "count": "8",
       "reason": "10月15日之本益比為94.83，且股價淨值比為12.19 。另當日週轉率為 5.65%，單一投資人當日賣出該有價證券之成交金額占當日該有價證券總成交金額比率10%以上，且達新台幣壹億元以上﹝第六款﹞。",
       "close": "467.50",
       "label": "3450 聯鈞"
@@ -8768,7 +9784,7 @@
       "stock_id": "3450",
       "name": "聯鈞",
       "announce_date": "2026-10-13",
-      "count": "7",
+      "count": "8",
       "reason": "10月13日之本益比為95.94，且股價淨值比為12.34 。另當日週轉率為 7.59%，暨港商野村證券商成交賣出金額達新臺幣壹億元以上，且占當日該有價證券總成交金額比率為10.95%。單一投資人當日賣出該有價證券之成交金額占當日該有價證券總成交金額比率10%以上，且達新台幣壹億元以上﹝第六款﹞。",
       "close": "473.00",
       "label": "3450 聯鈞"
@@ -8779,7 +9795,7 @@
       "stock_id": "3450",
       "name": "聯鈞",
       "announce_date": "2026-10-07",
-      "count": "7",
+      "count": "8",
       "reason": "10月07日之本益比為 108.52，且股價淨值比為13.95 。另當日週轉率為 8.31%，暨美商高盛證券商成交賣出金額達新臺幣壹億元以上，且占當日該有價證券總成交金額比率為12.98%﹝第六款﹞。",
       "close": "535.00",
       "label": "3450 聯鈞"
@@ -8790,7 +9806,7 @@
       "stock_id": "3450",
       "name": "聯鈞",
       "announce_date": "2026-10-05",
-      "count": "7",
+      "count": "8",
       "reason": "10月05日之本益比為 111.16，且股價淨值比為14.29 。另當日週轉率為 8.18%，暨元大證券商成交買進金額達新臺幣壹億元以上，且占當日該有價證券總成交金額比率為26.36%﹝第六款﹞。",
       "close": "548.00",
       "label": "3450 聯鈞"
@@ -9047,6 +10063,17 @@
       "reason": "最近六個營業日累積收盤價跌幅達41.11%﹝第一款﹞。",
       "close": "6.28",
       "label": "3593 力銘"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "3596",
+      "name": "智易",
+      "announce_date": "2026-12-23",
+      "count": "1",
+      "reason": "最近六個營業日累積收盤價漲幅達40.06%。且12月23日之成交量為最近六十個營業日日平均成交量之12.95 倍﹝第三款﹞。且12月23日之週轉率為11.44%﹝第四款﹞。",
+      "close": "208.00",
+      "label": "3596 智易"
     },
     {
       "market": "TWSE",
@@ -9548,8 +10575,19 @@
       "type": "attention",
       "stock_id": "3715",
       "name": "定穎投控",
+      "announce_date": "2026-12-23",
+      "count": "8",
+      "reason": "12月22日之最近六個營業日之當日沖銷成交量占最近六個營業日總成交量比率71.09%，且12月22日當日沖銷成交量占該日總成交量比率66.69%<font color='#FF0000'>﹝第十三款﹞</font>。",
+      "close": "151.50",
+      "label": "3715 定穎投控"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "3715",
+      "name": "定穎投控",
       "announce_date": "2026-12-15",
-      "count": "7",
+      "count": "8",
       "reason": "12月14日之最近六個營業日之當日沖銷成交量占最近六個營業日總成交量比率68.09%，且12月14日當日沖銷成交量占該日總成交量比率77.69%<font color='#FF0000'>﹝第十三款﹞</font>。",
       "close": "148.00",
       "label": "3715 定穎投控"
@@ -9560,7 +10598,7 @@
       "stock_id": "3715",
       "name": "定穎投控",
       "announce_date": "2026-12-14",
-      "count": "7",
+      "count": "8",
       "reason": "最近六個營業日之累積週轉率為51.46%。且12月14日之週轉率為13.59%<font color='#FF0000'>﹝第十款﹞</font>。12月11日之最近六個營業日之當日沖銷成交量占最近六個營業日總成交量比率63.49%，且12月11日當日沖銷成交量占該日總成交量比率68.64%<font color='#FF0000'>﹝第十三款﹞</font>。",
       "close": "148.50",
       "label": "3715 定穎投控"
@@ -9571,7 +10609,7 @@
       "stock_id": "3715",
       "name": "定穎投控",
       "announce_date": "2026-12-04",
-      "count": "7",
+      "count": "8",
       "reason": "12月03日之最近六個營業日之當日沖銷成交量占最近六個營業日總成交量比率62.69%，且12月03日當日沖銷成交量占該日總成交量比率64.72%<font color='#FF0000'>﹝第十三款﹞</font>。",
       "close": "160.00",
       "label": "3715 定穎投控"
@@ -9582,7 +10620,7 @@
       "stock_id": "3715",
       "name": "定穎投控",
       "announce_date": "2026-12-01",
-      "count": "7",
+      "count": "8",
       "reason": "最近六個營業日累積收盤價漲幅達29.45%。且12月01日之成交量為最近六十個營業日日平均成交量之5.37倍﹝第三款﹞。且12月01日之週轉率為20.79%﹝第四款﹞。",
       "close": "164.50",
       "label": "3715 定穎投控"
@@ -9593,7 +10631,7 @@
       "stock_id": "3715",
       "name": "定穎投控",
       "announce_date": "2026-11-26",
-      "count": "7",
+      "count": "8",
       "reason": "11月25日之最近六個營業日之當日沖銷成交量占最近六個營業日總成交量比率67.54%，且11月25日當日沖銷成交量占該日總成交量比率76.71%<font color='#FF0000'>﹝第十三款﹞</font>。",
       "close": "143.50",
       "label": "3715 定穎投控"
@@ -9604,7 +10642,7 @@
       "stock_id": "3715",
       "name": "定穎投控",
       "announce_date": "2026-11-16",
-      "count": "7",
+      "count": "8",
       "reason": "最近六個營業日累積收盤價漲幅達35.00%﹝第一款﹞。",
       "close": "137.50",
       "label": "3715 定穎投控"
@@ -9615,7 +10653,7 @@
       "stock_id": "3715",
       "name": "定穎投控",
       "announce_date": "2026-11-13",
-      "count": "7",
+      "count": "8",
       "reason": "最近六個營業日累積收盤價漲幅達33.19%﹝第一款﹞。且11月13日之成交量為最近六十個營業日日平均成交量之7.93倍﹝第三款﹞。且11月13日之週轉率為21.23%﹝第四款﹞。",
       "close": "141.50",
       "label": "3715 定穎投控"
@@ -9790,8 +10828,19 @@
       "type": "attention",
       "stock_id": "4540",
       "name": "全球傳動",
+      "announce_date": "2026-12-23",
+      "count": "2",
+      "reason": "最近六個營業日累積收盤價漲幅達27.71%。且12月23日之週轉率為12.66%﹝第四款﹞。12月22日之最近六個營業日之當日沖銷成交量占最近六個營業日總成交量比率62.33%，且12月22日當日沖銷成交量占該日總成交量比率71.53%<font color='#FF0000'>﹝第十三款﹞</font>。",
+      "close": "66.00",
+      "label": "4540 全球傳動"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "4540",
+      "name": "全球傳動",
       "announce_date": "2026-12-22",
-      "count": "1",
+      "count": "2",
       "reason": "最近六個營業日累積收盤價漲幅達30.63%。且12月22日之成交量為最近六十個營業日日平均成交量之7.26倍﹝第三款﹞。且12月22日之週轉率為19.83%﹝第四款﹞。",
       "close": "67.30",
       "label": "4540 全球傳動"
@@ -10175,8 +11224,19 @@
       "type": "attention",
       "stock_id": "4919",
       "name": "新唐",
+      "announce_date": "2026-12-23",
+      "count": "4",
+      "reason": "最近六個營業日累積收盤價漲幅達25.30%。且12月23日之週轉率為10.79%﹝第四款﹞。12月22日之最近六個營業日之當日沖銷成交量占最近六個營業日總成交量比率61.67%，且12月22日當日沖銷成交量占該日總成交量比率65.68%<font color='#FF0000'>﹝第十三款﹞</font>。",
+      "close": "117.50",
+      "label": "4919 新唐"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "4919",
+      "name": "新唐",
       "announce_date": "2026-11-06",
-      "count": "3",
+      "count": "4",
       "reason": "最近六個營業日累積收盤價跌幅達38.48%﹝第一款﹞。",
       "close": "88.90",
       "label": "4919 新唐"
@@ -10187,7 +11247,7 @@
       "stock_id": "4919",
       "name": "新唐",
       "announce_date": "2026-11-05",
-      "count": "3",
+      "count": "4",
       "reason": "最近六個營業日累積收盤價跌幅達35.81%﹝第一款﹞。",
       "close": "97.70",
       "label": "4919 新唐"
@@ -10198,7 +11258,7 @@
       "stock_id": "4919",
       "name": "新唐",
       "announce_date": "2026-10-05",
-      "count": "3",
+      "count": "4",
       "reason": "10月02日之最近六個營業日之當日沖銷成交量占最近六個營業日總成交量比率60.28%，且10月02日當日沖銷成交量占該日總成交量比率67.19%<font color='#FF0000'>﹝第十三款﹞</font>。",
       "close": "155.50",
       "label": "4919 新唐"
@@ -10378,6 +11438,17 @@
       "reason": "11月09日之最近六個營業日之當日沖銷成交量占最近六個營業日總成交量比率60.19%，且11月09日當日沖銷成交量占該日總成交量比率60.77%<font color='#FF0000'>﹝第十三款﹞</font>。",
       "close": "263.00",
       "label": "4967 十銓"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "4968",
+      "name": "立積",
+      "announce_date": "2026-12-23",
+      "count": "1",
+      "reason": "最近六個營業日累積收盤價漲幅達26.83%。且12月23日之成交量為最近六十個營業日日平均成交量之12.38 倍﹝第三款﹞。",
+      "close": "88.40",
+      "label": "4968 立積"
     },
     {
       "market": "TWSE",
@@ -10587,6 +11658,17 @@
       "reason": "最近六個營業日累積收盤價跌幅達29.69%。且六個營業日起迄兩個營業日收盤價價差達79.00 元﹝第一款﹞。",
       "close": "211.00",
       "label": "5284 jpp-KY"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "5388",
+      "name": "中磊",
+      "announce_date": "2026-12-23",
+      "count": "1",
+      "reason": "最近六個營業日累積收盤價漲幅達36.23%。且12月23日之成交量為最近六十個營業日日平均成交量之20.71 倍﹝第三款﹞。且12月23日之週轉率為33.16%﹝第四款﹞。",
+      "close": "102.00",
+      "label": "5388 中磊"
     },
     {
       "market": "TWSE",
@@ -12309,8 +13391,19 @@
       "type": "attention",
       "stock_id": "6550",
       "name": "北極星藥業-KY",
+      "announce_date": "2026-12-23",
+      "count": "3",
+      "reason": "最近六個營業日累積收盤價漲幅達27.54%。且12月23日之成交量為最近六十個營業日日平均成交量之6.08倍﹝第三款﹞。且12月23日兆豐證券商賣出之比率為36.61%﹝第五款﹞。",
+      "close": "20.90",
+      "label": "6550 北極星藥業-KY"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "6550",
+      "name": "北極星藥業-KY",
       "announce_date": "2026-12-17",
-      "count": "2",
+      "count": "3",
       "reason": "最近六個營業日累積收盤價漲幅達37.87%﹝第一款﹞。",
       "close": "17.35",
       "label": "6550 北極星藥業-KY"
@@ -12321,7 +13414,7 @@
       "stock_id": "6550",
       "name": "北極星藥業-KY",
       "announce_date": "2026-12-15",
-      "count": "2",
+      "count": "3",
       "reason": "最近六個營業日累積收盤價漲幅達35.07%﹝第一款﹞。且12月15日之成交量為最近六十個營業日日平均成交量之6.04倍﹝第三款﹞。",
       "close": "16.10",
       "label": "6550 北極星藥業-KY"
@@ -13607,8 +14700,19 @@
       "type": "attention",
       "stock_id": "7765",
       "name": "中華資安",
+      "announce_date": "2026-12-23",
+      "count": "13",
+      "reason": "最近六個營業日累積收盤價漲幅達39.19%。且12月23日之週轉率為38.00%﹝第四款﹞。最近三十個營業日起迄兩個營業日之收盤價漲幅達175.51% 。最近六十個營業日起迄兩個營業日之收盤價漲幅達180.08% 。最近九十個營業日起迄兩個營業日之收盤價漲幅達198.01% ﹝第二款﹞。12月22日之最近六個營業日之當日沖銷成交量占最近六個營業日總成交量比率78.16%，且12月22日當日沖銷成交量占該日總成交量比率77.70%<font color='#FF0000'>﹝第十三款﹞</font>。",
+      "close": "675.00",
+      "label": "7765 中華資安"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "7765",
+      "name": "中華資安",
       "announce_date": "2026-12-22",
-      "count": "12",
+      "count": "13",
       "reason": "最近六個營業日累積收盤價漲幅達30.68%。且12月22日之週轉率為33.58%﹝第四款﹞。最近三十個營業日起迄兩個營業日之收盤價漲幅達152.15% 。最近六十個營業日起迄兩個營業日之收盤價漲幅達152.67% 。最近九十個營業日起迄兩個營業日之收盤價漲幅達166.95% ﹝第二款﹞。",
       "close": "614.00",
       "label": "7765 中華資安"
@@ -13619,7 +14723,7 @@
       "stock_id": "7765",
       "name": "中華資安",
       "announce_date": "2026-12-21",
-      "count": "12",
+      "count": "13",
       "reason": "最近六個營業日累積收盤價漲幅達32.37%。且12月21日之週轉率為14.48%﹝第四款﹞。最近三十個營業日起迄兩個營業日之收盤價漲幅達135.26% 。最近六十個營業日起迄兩個營業日之收盤價漲幅達135.26% ﹝第二款﹞。",
       "close": "567.00",
       "label": "7765 中華資安"
@@ -13630,7 +14734,7 @@
       "stock_id": "7765",
       "name": "中華資安",
       "announce_date": "2026-12-17",
-      "count": "12",
+      "count": "13",
       "reason": "最近六個營業日累積收盤價漲幅達27.06%。且六個營業日起迄兩個營業日收盤價價差達75.50 元﹝第一款﹞。且12月17日之週轉率為39.29%﹝第四款﹞。最近三十個營業日起迄兩個營業日之收盤價漲幅達114.83% ﹝第二款﹞。",
       "close": "507.00",
       "label": "7765 中華資安"
@@ -13641,7 +14745,7 @@
       "stock_id": "7765",
       "name": "中華資安",
       "announce_date": "2026-12-14",
-      "count": "12",
+      "count": "13",
       "reason": "12月11日之最近六個營業日之當日沖銷成交量占最近六個營業日總成交量比率80.03%，且12月11日當日沖銷成交量占該日總成交量比率87.38%<font color='#FF0000'>﹝第十三款﹞</font>。",
       "close": "457.50",
       "label": "7765 中華資安"
@@ -13652,7 +14756,7 @@
       "stock_id": "7765",
       "name": "中華資安",
       "announce_date": "2026-12-10",
-      "count": "12",
+      "count": "13",
       "reason": "最近六個營業日累積收盤價漲幅達27.06%。且六個營業日起迄兩個營業日收盤價價差達62.50 元﹝第一款﹞。且12月10日之成交量為最近六十個營業日日平均成交量之6.63倍﹝第三款﹞。且12月10日之週轉率為34.05%﹝第四款﹞。",
       "close": "431.50",
       "label": "7765 中華資安"
@@ -13663,7 +14767,7 @@
       "stock_id": "7765",
       "name": "中華資安",
       "announce_date": "2026-12-08",
-      "count": "12",
+      "count": "13",
       "reason": "12月07日之最近六個營業日之當日沖銷成交量占最近六個營業日總成交量比率69.78%，且12月07日當日沖銷成交量占該日總成交量比率83.00%<font color='#FF0000'>﹝第十三款﹞</font>。",
       "close": "366.00",
       "label": "7765 中華資安"
@@ -13674,7 +14778,7 @@
       "stock_id": "7765",
       "name": "中華資安",
       "announce_date": "2026-12-07",
-      "count": "12",
+      "count": "13",
       "reason": "最近六個營業日累積收盤價漲幅達29.37%。且六個營業日起迄兩個營業日收盤價價差達76.50 元﹝第一款﹞。且12月07日之成交量為最近六十個營業日日平均成交量之13.54 倍﹝第三款﹞。且12月07日之週轉率為53.51%﹝第四款﹞。",
       "close": "384.50",
       "label": "7765 中華資安"
@@ -13685,7 +14789,7 @@
       "stock_id": "7765",
       "name": "中華資安",
       "announce_date": "2026-12-04",
-      "count": "12",
+      "count": "13",
       "reason": "最近六個營業日累積收盤價漲幅達32.69%。且六個營業日起迄兩個營業日收盤價價差達114.00元﹝第一款﹞。",
       "close": "405.50",
       "label": "7765 中華資安"
@@ -13696,7 +14800,7 @@
       "stock_id": "7765",
       "name": "中華資安",
       "announce_date": "2026-12-01",
-      "count": "12",
+      "count": "13",
       "reason": "最近六個營業日之累積週轉率為66.43%。且12月01日之週轉率為13.30%<font color='#FF0000'>﹝第十款﹞</font>。",
       "close": "338.00",
       "label": "7765 中華資安"
@@ -13707,7 +14811,7 @@
       "stock_id": "7765",
       "name": "中華資安",
       "announce_date": "2026-11-23",
-      "count": "12",
+      "count": "13",
       "reason": "11月20日之最近六個營業日之當日沖銷成交量占最近六個營業日總成交量比率65.05%，且11月20日當日沖銷成交量占該日總成交量比率80.70%<font color='#FF0000'>﹝第十三款﹞</font>。",
       "close": "270.00",
       "label": "7765 中華資安"
@@ -13718,7 +14822,7 @@
       "stock_id": "7765",
       "name": "中華資安",
       "announce_date": "2026-11-20",
-      "count": "12",
+      "count": "13",
       "reason": "最近六個營業日之累積週轉率為50.02%。且11月20日之週轉率為21.08%<font color='#FF0000'>﹝第十款﹞</font>。",
       "close": "294.50",
       "label": "7765 中華資安"
@@ -13729,7 +14833,7 @@
       "stock_id": "7765",
       "name": "中華資安",
       "announce_date": "2026-11-19",
-      "count": "12",
+      "count": "13",
       "reason": "最近六個營業日平均成交量較最近六十個營業日之日平均成交量放大為5.41倍。當日之成交量較最近六十個營業日之平均成交量放大為 11.01倍<font color='#FF0000'>﹝第九款﹞</font>。",
       "close": "268.00",
       "label": "7765 中華資安"
@@ -14091,8 +15195,19 @@
       "type": "attention",
       "stock_id": "8033",
       "name": "雷虎",
+      "announce_date": "2026-12-23",
+      "count": "4",
+      "reason": "12月23日之本益比為 426.56，且股價淨值比為6.95。另當日週轉率為11.23%，暨元大證券商成交賣出金額達新臺幣壹億元以上，且占當日該有價證券總成交金額比率為30.19%。且其股價淨值比較該類股股價淨值比四倍以上﹝第六款﹞。",
+      "close": "136.50",
+      "label": "8033 雷虎"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "8033",
+      "name": "雷虎",
       "announce_date": "2026-12-18",
-      "count": "3",
+      "count": "4",
       "reason": "12月18日之本益比為 401.56，且股價淨值比為6.54。另當日週轉率為 5.83%，且其股價淨值比較該類股股價淨值比四倍以上﹝第六款﹞。",
       "close": "128.50",
       "label": "8033 雷虎"
@@ -14103,7 +15218,7 @@
       "stock_id": "8033",
       "name": "雷虎",
       "announce_date": "2026-12-17",
-      "count": "3",
+      "count": "4",
       "reason": "12月16日之最近六個營業日之當日沖銷成交量占最近六個營業日總成交量比率65.50%，且12月16日當日沖銷成交量占該日總成交量比率73.57%<font color='#FF0000'>﹝第十三款﹞</font>。",
       "close": "121.50",
       "label": "8033 雷虎"
@@ -14114,7 +15229,7 @@
       "stock_id": "8033",
       "name": "雷虎",
       "announce_date": "2026-12-16",
-      "count": "3",
+      "count": "4",
       "reason": "12月16日之本益比為 389.06，且股價淨值比為6.34。另當日週轉率為17.72%，暨元大證券商成交買進金額達新臺幣壹億元以上，且占當日該有價證券總成交金額比率為25.63%。且其股價淨值比較該類股股價淨值比四倍以上﹝第六款﹞。",
       "close": "124.50",
       "label": "8033 雷虎"
@@ -14652,8 +15767,19 @@
       "type": "attention",
       "stock_id": "9103",
       "name": "美德醫療-DR",
+      "announce_date": "2026-12-23",
+      "count": "23",
+      "reason": "公開資訊觀測站公告當日之前一個營業日臺灣存託憑證兩地收盤價溢價107.36% ﹝第八款﹞。",
+      "close": "4.81",
+      "label": "9103 美德醫療-DR"
+    },
+    {
+      "market": "TWSE",
+      "type": "attention",
+      "stock_id": "9103",
+      "name": "美德醫療-DR",
       "announce_date": "2026-12-21",
-      "count": "22",
+      "count": "23",
       "reason": "公開資訊觀測站公告當日之前一個營業日臺灣存託憑證兩地收盤價溢價113.00% ﹝第八款﹞。",
       "close": "4.82",
       "label": "9103 美德醫療-DR"
@@ -14664,7 +15790,7 @@
       "stock_id": "9103",
       "name": "美德醫療-DR",
       "announce_date": "2026-12-18",
-      "count": "22",
+      "count": "23",
       "reason": "公開資訊觀測站公告當日之前一個營業日臺灣存託憑證兩地收盤價溢價100.43% ﹝第八款﹞。",
       "close": "4.75",
       "label": "9103 美德醫療-DR"
@@ -14675,7 +15801,7 @@
       "stock_id": "9103",
       "name": "美德醫療-DR",
       "announce_date": "2026-12-16",
-      "count": "22",
+      "count": "23",
       "reason": "公開資訊觀測站公告當日之前一個營業日臺灣存託憑證兩地收盤價溢價92.15 % ﹝第八款﹞。",
       "close": "4.71",
       "label": "9103 美德醫療-DR"
@@ -14686,7 +15812,7 @@
       "stock_id": "9103",
       "name": "美德醫療-DR",
       "announce_date": "2026-12-10",
-      "count": "22",
+      "count": "23",
       "reason": "公開資訊觀測站公告當日之前一個營業日臺灣存託憑證兩地收盤價溢價104.46% ﹝第八款﹞。",
       "close": "4.94",
       "label": "9103 美德醫療-DR"
@@ -14697,7 +15823,7 @@
       "stock_id": "9103",
       "name": "美德醫療-DR",
       "announce_date": "2026-12-03",
-      "count": "22",
+      "count": "23",
       "reason": "公開資訊觀測站公告當日之前一個營業日臺灣存託憑證兩地收盤價溢價106.67% ﹝第八款﹞。",
       "close": "4.67",
       "label": "9103 美德醫療-DR"
@@ -14708,7 +15834,7 @@
       "stock_id": "9103",
       "name": "美德醫療-DR",
       "announce_date": "2026-12-02",
-      "count": "22",
+      "count": "23",
       "reason": "公開資訊觀測站公告當日之前一個營業日臺灣存託憑證兩地收盤價溢價113.36% ﹝第八款﹞。",
       "close": "4.65",
       "label": "9103 美德醫療-DR"
@@ -14719,7 +15845,7 @@
       "stock_id": "9103",
       "name": "美德醫療-DR",
       "announce_date": "2026-12-01",
-      "count": "22",
+      "count": "23",
       "reason": "公開資訊觀測站公告當日之前一個營業日臺灣存託憑證兩地收盤價溢價111.98% ﹝第八款﹞。",
       "close": "4.63",
       "label": "9103 美德醫療-DR"
@@ -14730,7 +15856,7 @@
       "stock_id": "9103",
       "name": "美德醫療-DR",
       "announce_date": "2026-11-30",
-      "count": "22",
+      "count": "23",
       "reason": "公開資訊觀測站公告當日之前一個營業日臺灣存託憑證兩地收盤價溢價109.68% ﹝第八款﹞。",
       "close": "4.60",
       "label": "9103 美德醫療-DR"
@@ -14741,7 +15867,7 @@
       "stock_id": "9103",
       "name": "美德醫療-DR",
       "announce_date": "2026-11-26",
-      "count": "22",
+      "count": "23",
       "reason": "公開資訊觀測站公告當日之前一個營業日臺灣存託憑證兩地收盤價溢價108.29% ﹝第八款﹞。",
       "close": "4.58",
       "label": "9103 美德醫療-DR"
@@ -14752,7 +15878,7 @@
       "stock_id": "9103",
       "name": "美德醫療-DR",
       "announce_date": "2026-11-24",
-      "count": "22",
+      "count": "23",
       "reason": "公開資訊觀測站公告當日之前一個營業日臺灣存託憑證兩地收盤價溢價102.70% ﹝第八款﹞。",
       "close": "4.73",
       "label": "9103 美德醫療-DR"
@@ -14763,7 +15889,7 @@
       "stock_id": "9103",
       "name": "美德醫療-DR",
       "announce_date": "2026-11-23",
-      "count": "22",
+      "count": "23",
       "reason": "公開資訊觀測站公告當日之前一個營業日臺灣存託憑證兩地收盤價溢價94.27 % ﹝第八款﹞。",
       "close": "4.50",
       "label": "9103 美德醫療-DR"
@@ -14774,7 +15900,7 @@
       "stock_id": "9103",
       "name": "美德醫療-DR",
       "announce_date": "2026-11-17",
-      "count": "22",
+      "count": "23",
       "reason": "公開資訊觀測站公告當日之前一個營業日臺灣存託憑證兩地收盤價溢價94.12 % ﹝第八款﹞。",
       "close": "4.96",
       "label": "9103 美德醫療-DR"
@@ -14785,7 +15911,7 @@
       "stock_id": "9103",
       "name": "美德醫療-DR",
       "announce_date": "2026-11-11",
-      "count": "22",
+      "count": "23",
       "reason": "公開資訊觀測站公告當日之前一個營業日臺灣存託憑證兩地收盤價溢價90.94 % ﹝第八款﹞。",
       "close": "5.16",
       "label": "9103 美德醫療-DR"
@@ -14796,7 +15922,7 @@
       "stock_id": "9103",
       "name": "美德醫療-DR",
       "announce_date": "2026-11-06",
-      "count": "22",
+      "count": "23",
       "reason": "公開資訊觀測站公告當日之前一個營業日臺灣存託憑證兩地收盤價溢價89.14 % ﹝第八款﹞。",
       "close": "5.13",
       "label": "9103 美德醫療-DR"
@@ -14807,7 +15933,7 @@
       "stock_id": "9103",
       "name": "美德醫療-DR",
       "announce_date": "2026-11-03",
-      "count": "22",
+      "count": "23",
       "reason": "公開資訊觀測站公告當日之前一個營業日臺灣存託憑證兩地收盤價溢價103.15% ﹝第八款﹞。",
       "close": "5.34",
       "label": "9103 美德醫療-DR"
@@ -14818,7 +15944,7 @@
       "stock_id": "9103",
       "name": "美德醫療-DR",
       "announce_date": "2026-10-28",
-      "count": "22",
+      "count": "23",
       "reason": "公開資訊觀測站公告當日之前一個營業日臺灣存託憑證兩地收盤價溢價101.85% ﹝第八款﹞。",
       "close": "5.52",
       "label": "9103 美德醫療-DR"
@@ -14829,7 +15955,7 @@
       "stock_id": "9103",
       "name": "美德醫療-DR",
       "announce_date": "2026-10-20",
-      "count": "22",
+      "count": "23",
       "reason": "公開資訊觀測站公告當日之前一個營業日臺灣存託憑證兩地收盤價溢價91.95 % ﹝第八款﹞。",
       "close": "5.73",
       "label": "9103 美德醫療-DR"
@@ -14840,7 +15966,7 @@
       "stock_id": "9103",
       "name": "美德醫療-DR",
       "announce_date": "2026-10-13",
-      "count": "22",
+      "count": "23",
       "reason": "最近六個營業日累積收盤價漲幅達36.40%﹝第一款﹞。且10月13日之成交量為最近六十個營業日日平均成交量之16.85 倍﹝第三款﹞。且10月13日之週轉率為14.98%﹝第四款﹞。公開資訊觀測站公告當日之前一個營業日臺灣存託憑證兩地收盤價溢價103.14% ﹝第八款﹞。",
       "close": "7.02",
       "label": "9103 美德醫療-DR"
@@ -14851,7 +15977,7 @@
       "stock_id": "9103",
       "name": "美德醫療-DR",
       "announce_date": "2026-10-12",
-      "count": "22",
+      "count": "23",
       "reason": "公開資訊觀測站公告當日之前一個營業日臺灣存託憑證兩地收盤價溢價94.06 % ﹝第八款﹞。",
       "close": "6.46",
       "label": "9103 美德醫療-DR"
@@ -14862,7 +15988,7 @@
       "stock_id": "9103",
       "name": "美德醫療-DR",
       "announce_date": "2026-10-08",
-      "count": "22",
+      "count": "23",
       "reason": "公開資訊觀測站公告當日之前一個營業日臺灣存託憑證兩地收盤價溢價82.59 % ﹝第八款﹞。",
       "close": "5.88",
       "label": "9103 美德醫療-DR"
@@ -14873,7 +15999,7 @@
       "stock_id": "9103",
       "name": "美德醫療-DR",
       "announce_date": "2026-10-07",
-      "count": "22",
+      "count": "23",
       "reason": "公開資訊觀測站公告當日之前一個營業日臺灣存託憑證兩地收盤價溢價72.20 % 且當日收盤價為最近六個營業日收盤價最高者﹝第八款﹞。",
       "close": "5.35",
       "label": "9103 美德醫療-DR"
@@ -14884,7 +16010,7 @@
       "stock_id": "9103",
       "name": "美德醫療-DR",
       "announce_date": "2026-10-06",
-      "count": "22",
+      "count": "23",
       "reason": "公開資訊觀測站公告當日之前一個營業日臺灣存託憑證兩地收盤價溢價72.18 % 且當日收盤價為最近六個營業日收盤價最高者﹝第八款﹞。",
       "close": "5.08",
       "label": "9103 美德醫療-DR"
@@ -15255,6 +16381,30 @@
     {
       "market": "TPEx",
       "type": "disposal",
+      "stock_id": "3259",
+      "name": "鑫創",
+      "announce_date": "2026-12-23",
+      "period_start": "2026-12-24",
+      "period_end": "2026-12-31",
+      "measure": "",
+      "reason": "連續3個營業日",
+      "label": "3259 鑫創"
+    },
+    {
+      "market": "TPEx",
+      "type": "disposal",
+      "stock_id": "7819",
+      "name": "精誠金融",
+      "announce_date": "2026-12-23",
+      "period_start": "2026-12-24",
+      "period_end": "2026-12-31",
+      "measure": "",
+      "reason": "連續3個營業日",
+      "label": "7819"
+    },
+    {
+      "market": "TPEx",
+      "type": "disposal",
       "stock_id": "4198",
       "name": "欣大健康",
       "announce_date": "2026-12-22",
@@ -15407,6 +16557,325 @@
       "measure": "",
       "reason": "連續3個營業日",
       "label": "729186 華星光統一61購01"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "3105",
+      "name": "穩懋",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(自當日之前一個營業日起)之當日沖銷成交量占總成交量比率達73.31%，當日之前一個營業日當日沖銷成交量占總成交量達76.97%（第十三款)",
+      "close": "518.00",
+      "label": "3105 穩懋"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "3163",
+      "name": "波若威",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(自當日之前一個營業日起)之當日沖銷成交量占總成交量比率達67.83%，當日之前一個營業日當日沖銷成交量占總成交量達75.33%（第十三款)",
+      "close": "337.50",
+      "label": "3163 波若威"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "3259",
+      "name": "鑫創",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)累積之最後成交價漲幅達52.35%(第一款)",
+      "close": "11.05",
+      "label": "3259 鑫創"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "3491",
+      "name": "昇達科",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "當日本益比為102.14、股價淨值比為22.37且為其所屬產業類別股價淨值比之5.1倍、當日週轉率達6.09%(第六款)",
+      "close": "1525.00",
+      "label": "3491 昇達科"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "3558",
+      "name": "神準",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)累積之最後成交價漲幅達35.14%(第一款)當日之成交量較最近六十個營業日日平均成交量放大14.52倍(第三款)",
+      "close": "131.50",
+      "label": "3558 神準"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "4147",
+      "name": "中裕",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)累積之最後成交價漲幅達27.11%，當日之成交量較最近六十個營業日日平均成交量放大6.92倍(第三款)",
+      "close": "72.40",
+      "label": "4147 中裕"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "4174",
+      "name": "浩鼎",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近三十個營業日(含當日)起迄兩個營業日之最後成交價漲幅達164.54%(第二款)最近六十個營業日(含當日)起迄兩個營業日之最後成交價漲幅達390.72%(第二款)最近九十個營業日(含當日)起迄兩個營業日之最後成交價漲幅達448.02%(第二款)",
+      "close": "145.50",
+      "label": "4174 浩鼎"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "4198",
+      "name": "欣大健康",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)累積之最後成交價漲幅達46.6%(第一款)最近三十個營業日(含當日)起迄兩個營業日之最後成交價漲幅達129.94%(第二款)",
+      "close": "107.50",
+      "label": "4198 欣大健康"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "4979",
+      "name": "華星光",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(自當日之前一個營業日起)之當日沖銷成交量占總成交量比率達62.97%，當日之前一個營業日當日沖銷成交量占總成交量達75.01%（第十三款)",
+      "close": "278.50",
+      "label": "4979 華星光"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "5212",
+      "name": "凌網",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)累積之最後成交價漲幅達34.17%，當日之成交量較最近六十個營業日日平均成交量放大10.32倍(第三款)",
+      "close": "77.40",
+      "label": "5212 凌網"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "5490",
+      "name": "同亨",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)累積之最後成交價漲幅達28.65%，當日週轉率達19.47%(第四款)",
+      "close": "52.70",
+      "label": "5490 同亨"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "6148",
+      "name": "驊宏資",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)之累積週轉率為171.19%，當日週轉率達40.86%(第十款)",
+      "close": "46.80",
+      "label": "6148 驊宏資"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "6163",
+      "name": "華電網",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(自當日之前一個營業日起)之當日沖銷成交量占總成交量比率達64.4%，當日之前一個營業日當日沖銷成交量占總成交量達66.27%（第十三款)",
+      "close": "41.15",
+      "label": "6163 華電網"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "6199",
+      "name": "天品",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)之累積週轉率為87.59%，當日週轉率達16.02%(第十款)",
+      "close": "187.50",
+      "label": "6199 天品"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "6223",
+      "name": "旺矽",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)起迄兩個營業日之最後成交價價差達新臺幣840元(第十一款)",
+      "close": "2970.00",
+      "label": "6223 旺矽"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "6231",
+      "name": "系微",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)累積之最後成交價漲幅達37.72%，當日之成交量較最近六十個營業日日平均成交量放大5.14倍(第三款)",
+      "close": "285.00",
+      "label": "6231 系微"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "6245",
+      "name": "立端",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)之累積週轉率為60.26%，當日週轉率達21.95%(第十款)",
+      "close": "155.00",
+      "label": "6245 立端"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "6263",
+      "name": "普萊德",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)累積之最後成交價漲幅達33.34%，當日之成交量較最近六十個營業日日平均成交量放大16.04倍(第三款)當日週轉率達17.03%(第四款)",
+      "close": "231.50",
+      "label": "6263 普萊德"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "6510",
+      "name": "精測",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)起迄兩個營業日之最後成交價價差達新臺幣395元(第十一款)",
+      "close": "1715.00",
+      "label": "6510 精測"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "6588",
+      "name": "東典光電",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)累積之最後成交價漲幅達27.32%，當日之成交量較最近六十個營業日日平均成交量放大8.37倍(第三款)當日週轉率達19.75%(第四款)",
+      "close": "90.40",
+      "label": "6588 東典光電"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "6690",
+      "name": "安碁資訊",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)之累積週轉率為169.9%，當日週轉率達41.46%(第十款)",
+      "close": "396.00",
+      "label": "6690 安碁資訊"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "6865",
+      "name": "偉康科技",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)累積之最後成交價漲幅達39.66%(第一款)最近六十個營業日(含當日)起迄兩個營業日之最後成交價漲幅達135.65%(第二款)最近九十個營業日(含當日)起迄兩個營業日之最後成交價漲幅達161.26%(第二款)",
+      "close": "66.10",
+      "label": "6865 偉康科技"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "6910",
+      "name": "德鴻",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)之日平均成交量較最近六十個營業日日平均成交量放大為5.77倍，當日成交量較最近六十個營業日之日平均成交量放大為11.36倍(第九款)",
+      "close": "31.20",
+      "label": "6910 德鴻"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "704015",
+      "name": "台燿統一71購01",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)累積之最後成交價跌幅達48.08%(第一款)",
+      "close": "0.96",
+      "label": "704015 台燿統一71購01"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "704106",
+      "name": "精材統一64購01",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)累積之最後成交價跌幅達44.9%(第一款)",
+      "close": "1.06",
+      "label": "704106 精材統一64購01"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "705481",
+      "name": "亞泰統一62購01",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)累積之最後成交價跌幅達46.82%(第一款)",
+      "close": "3.78",
+      "label": "705481 亞泰統一62購01"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "7547",
+      "name": "碩網",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)累積之最後成交價漲幅達33.92%，當日之成交量較最近六十個營業日日平均成交量放大12.6倍(第三款)",
+      "close": "74.60",
+      "label": "7547 碩網"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "7819",
+      "name": "精誠金融",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)累積之最後成交價漲幅達48.04%(第一款)",
+      "close": "58.90",
+      "label": "7819"
+    },
+    {
+      "market": "TPEx",
+      "type": "attention",
+      "stock_id": "8272",
+      "name": "全景軟體",
+      "announce_date": "2026-12-23",
+      "count": null,
+      "reason": "最近六個營業日(含當日)累積之最後成交價漲幅達54.46%(第一款)最近三十個營業日(含當日)起迄兩個營業日之最後成交價漲幅達121.6%(第二款)最近六十個營業日(含當日)起迄兩個營業日之最後成交價漲幅達247.24%(第二款)最近九十個營業日(含當日)起迄兩個營業日之最後成交價漲幅達240.27%(第二款)",
+      "close": "220.50",
+      "label": "8272 全景軟體"
     },
     {
       "market": "TPEx",
@@ -68973,6 +70442,14 @@
           "low": 4.49,
           "close": 4.49,
           "in_disposal": true
+        },
+        {
+          "date": "2026-12-23",
+          "open": 4.97,
+          "high": 4.97,
+          "low": 4.97,
+          "close": 4.97,
+          "in_disposal": true
         }
       ],
       "period_start": "2026-12-21",
@@ -69067,6 +70544,14 @@
           "low": 172.0,
           "close": 180.5,
           "in_disposal": true
+        },
+        {
+          "date": "2026-12-23",
+          "open": 180.5,
+          "high": 185.5,
+          "low": 177.0,
+          "close": 183.0,
+          "in_disposal": true
         }
       ],
       "period_start": "2026-12-18",
@@ -69152,6 +70637,14 @@
           "high": 87.5,
           "low": 80.2,
           "close": 83.5,
+          "in_disposal": true
+        },
+        {
+          "date": "2026-12-23",
+          "open": 83.9,
+          "high": 87.5,
+          "low": 83.0,
+          "close": 85.4,
           "in_disposal": true
         }
       ],
@@ -69255,10 +70748,96 @@
           "low": 0.73,
           "close": 0.74,
           "in_disposal": true
+        },
+        {
+          "date": "2026-12-23",
+          "open": 0.74,
+          "high": 0.76,
+          "low": 0.69,
+          "close": 0.71,
+          "in_disposal": true
         }
       ],
       "period_start": "2026-12-17",
       "period_end": "2026-12-23"
+    },
+    "4198": {
+      "series": [
+        {
+          "date": "2026-12-11",
+          "open": 58.2,
+          "high": 60.0,
+          "low": 57.6,
+          "close": 59.6,
+          "in_disposal": false
+        },
+        {
+          "date": "2026-12-14",
+          "open": 60.2,
+          "high": 65.5,
+          "low": 59.9,
+          "close": 65.5,
+          "in_disposal": false
+        },
+        {
+          "date": "2026-12-15",
+          "open": 65.8,
+          "high": 72.0,
+          "low": 65.8,
+          "close": 68.8,
+          "in_disposal": false
+        },
+        {
+          "date": "2026-12-16",
+          "open": 71.0,
+          "high": 71.0,
+          "low": 67.4,
+          "close": 69.7,
+          "in_disposal": false
+        },
+        {
+          "date": "2026-12-17",
+          "open": 70.6,
+          "high": 76.6,
+          "low": 69.7,
+          "close": 76.6,
+          "in_disposal": false
+        },
+        {
+          "date": "2026-12-18",
+          "open": 82.0,
+          "high": 84.2,
+          "low": 81.3,
+          "close": 84.2,
+          "in_disposal": false
+        },
+        {
+          "date": "2026-12-21",
+          "open": 85.2,
+          "high": 92.6,
+          "low": 85.2,
+          "close": 92.6,
+          "in_disposal": false
+        },
+        {
+          "date": "2026-12-22",
+          "open": 98.0,
+          "high": 101.5,
+          "low": 96.4,
+          "close": 101.5,
+          "in_disposal": false
+        },
+        {
+          "date": "2026-12-23",
+          "open": 110.5,
+          "high": 111.5,
+          "low": 103.0,
+          "close": 107.5,
+          "in_disposal": true
+        }
+      ],
+      "period_start": "2026-12-23",
+      "period_end": "2026-12-30"
     },
     "6241": {
       "series": [
@@ -69349,6 +70928,14 @@
           "low": 27.35,
           "close": 28.3,
           "in_disposal": true
+        },
+        {
+          "date": "2026-12-23",
+          "open": 29.2,
+          "high": 29.6,
+          "low": 28.0,
+          "close": 28.5,
+          "in_disposal": true
         }
       ],
       "period_start": "2026-12-18",
@@ -69426,6 +71013,14 @@
           "high": 244.0,
           "low": 218.5,
           "close": 229.0,
+          "in_disposal": true
+        },
+        {
+          "date": "2026-12-23",
+          "open": 232.5,
+          "high": 240.0,
+          "low": 217.0,
+          "close": 228.0,
           "in_disposal": true
         }
       ],
@@ -69513,6 +71108,14 @@
           "low": 186.5,
           "close": 200.5,
           "in_disposal": true
+        },
+        {
+          "date": "2026-12-23",
+          "open": 200.5,
+          "high": 220.5,
+          "low": 196.0,
+          "close": 220.5,
+          "in_disposal": true
         }
       ],
       "period_start": "2026-12-21",
@@ -69598,6 +71201,14 @@
           "high": 30.75,
           "low": 28.8,
           "close": 30.1,
+          "in_disposal": true
+        },
+        {
+          "date": "2026-12-23",
+          "open": 28.6,
+          "high": 29.05,
+          "low": 27.1,
+          "close": 27.1,
           "in_disposal": true
         }
       ],
@@ -69692,6 +71303,14 @@
           "high": 784.0,
           "low": 733.0,
           "close": 761.0,
+          "in_disposal": true
+        },
+        {
+          "date": "2026-12-23",
+          "open": 756.0,
+          "high": 760.0,
+          "low": 705.0,
+          "close": 712.0,
           "in_disposal": true
         }
       ],
@@ -69795,6 +71414,14 @@
           "low": 66.7,
           "close": 69.8,
           "in_disposal": true
+        },
+        {
+          "date": "2026-12-23",
+          "open": 68.0,
+          "high": 68.6,
+          "low": 65.2,
+          "close": 65.3,
+          "in_disposal": true
         }
       ],
       "period_start": "2026-12-17",
@@ -69896,6 +71523,14 @@
           "high": 113.0,
           "low": 107.0,
           "close": 112.0,
+          "in_disposal": true
+        },
+        {
+          "date": "2026-12-23",
+          "open": 116.0,
+          "high": 122.0,
+          "low": 104.0,
+          "close": 120.0,
           "in_disposal": true
         }
       ],
@@ -70045,59 +71680,69 @@
   },
   "institutional_context": {
     "1795": {
-      "net5_lots": 7041.8,
-      "streak": 8,
-      "asof": "2026-12-22"
+      "net5_lots": 4565.4,
+      "streak": 9,
+      "asof": "2026-12-23"
     },
     "6614": {
-      "net5_lots": 499.2,
-      "streak": 3,
-      "asof": "2026-12-22"
+      "net5_lots": 850.1,
+      "streak": 4,
+      "asof": "2026-12-23"
     },
     "911868": {
       "net5_lots": -0.0,
       "streak": 0,
       "asof": "2026-12-21"
     },
+    "3259": {
+      "net5_lots": 9.0,
+      "streak": 4,
+      "asof": "2026-12-23"
+    },
+    "7819": {
+      "net5_lots": 187.3,
+      "streak": 2,
+      "asof": "2026-12-23"
+    },
     "4198": {
-      "net5_lots": 510.9,
-      "streak": 5,
-      "asof": "2026-12-22"
+      "net5_lots": 421.4,
+      "streak": 6,
+      "asof": "2026-12-23"
     },
     "6241": {
-      "net5_lots": -151.2,
-      "streak": 3,
-      "asof": "2026-12-22"
+      "net5_lots": 65.2,
+      "streak": 4,
+      "asof": "2026-12-23"
     },
     "6590": {
-      "net5_lots": 79.4,
-      "streak": 0,
-      "asof": "2026-12-22"
+      "net5_lots": 54.4,
+      "streak": 1,
+      "asof": "2026-12-23"
     },
     "8272": {
-      "net5_lots": 964.0,
-      "streak": 1,
-      "asof": "2026-12-22"
+      "net5_lots": 679.7,
+      "streak": 2,
+      "asof": "2026-12-23"
     },
     "8932": {
-      "net5_lots": 8113.3,
+      "net5_lots": 4336.2,
       "streak": 0,
-      "asof": "2026-12-22"
+      "asof": "2026-12-23"
     },
     "7717": {
-      "net5_lots": 5.8,
-      "streak": 3,
-      "asof": "2026-12-22"
+      "net5_lots": 21.6,
+      "streak": 4,
+      "asof": "2026-12-23"
     },
     "3564": {
-      "net5_lots": 650.4,
-      "streak": 1,
-      "asof": "2026-12-22"
+      "net5_lots": 193.9,
+      "streak": 0,
+      "asof": "2026-12-23"
     },
     "6423": {
-      "net5_lots": 70.7,
-      "streak": 1,
-      "asof": "2026-12-22"
+      "net5_lots": 90.5,
+      "streak": 2,
+      "asof": "2026-12-23"
     }
   },
   "disclaimer": "本資料為公開制度資訊之機械化彙整，非即時報價，非選股建議，僅供研究參考。不含官方注意/處置認定標準的預測（不做「明日是否會被處置」的預測）。上櫃(TPEx)歷史僅涵蓋本工具啟用後累積的資料，非完整歷史。price_context 的報酬為原始價差，未扣手續費/證交稅/滑價，非投資建議。institutional_context 是三大法人（外資+投信+自營）買賣超，不是券商分點「主力」買賣超，兩者是不同的資料與定義，勿混淆。"
